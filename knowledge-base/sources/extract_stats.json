@@ -110,18 +110,6 @@
     "out": "fir_1169.txt"
   },
   {
-    "file": "green_claims_proposal.pdf",
-    "pages": 80,
-    "chars": 241875,
-    "out": "green_claims_proposal.txt"
-  },
-  {
-    "file": "green_claims_swd.pdf",
-    "pages": 265,
-    "chars": 693280,
-    "out": "green_claims_swd.txt"
-  },
-  {
     "file": "knf_esa.html",
     "chars": 1707,
     "links": 19,
@@ -230,5 +218,17 @@
     "pages": 19,
     "chars": 39883,
     "out": "uznk.txt"
+  },
+  {
+    "file": "D20240928L.pdf",
+    "pages": 17,
+    "chars": 35240,
+    "out": "D20240928L.txt"
+  },
+  {
+    "file": "sygnalisci.pdf",
+    "pages": 17,
+    "chars": 35240,
+    "out": "sygnalisci.txt"
   }
 ]
