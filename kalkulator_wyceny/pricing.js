@@ -686,7 +686,7 @@
     if (express) {
       lineItems.push({
         id: 'express',
-        label: 'Tryb Ekspres: połowa czasu z oferty (+40%)',
+        label: 'Tryb Ekspres: połowa standardowego terminu (+40%)',
         detail: '40% od wartości zakresu audytu (' + formatPLN(auditScopeNetto) + '), po potwierdzeniu terminu',
         quantity: 1,
         unitPriceNetto: expressNetto,

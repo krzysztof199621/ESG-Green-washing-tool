@@ -4,9 +4,24 @@ const fs = require('node:fs');
 const path = require('node:path');
 const os = require('node:os');
 const { execFileSync } = require('node:child_process');
+const { pathToFileURL } = require('node:url');
 const P = require('./pricing.js');
 
-const CHROME_PATH = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+function resolveBrowser() {
+  const candidates = [
+    process.env.CHROME_PATH,
+    'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe',
+    'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe',
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+    '/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge'
+  ].filter(Boolean);
+  for (const candidate of candidates) {
+    if (fs.existsSync(candidate)) return candidate;
+  }
+  throw new Error('Nie znaleziono Chrome ani Edge do wygenerowania PDF.');
+}
+
+const CHROME_PATH = resolveBrowser();
 const ROOT_DIR = path.resolve(__dirname, '..');
 
 const LOGO_SVG = `
@@ -365,7 +380,7 @@ function buildHtmlDocument(doc) {
     </div>
     <div class="doc-tag">
       <div class="kicker">Wycena audytu greenwashingu</div>
-      <div class="date-line">Data wyceny: 29 listopada 2026 r.<br/>Podstawa: oferta Wariant B z ${esc(meta.offerDate)} (ważna do ${esc(meta.validUntil)})</div>
+      <div class="date-line">Data wyceny: ${esc(doc.quoteDate || '2 grudnia 2026 r.')}<br/>Podstawa: informacja handlowa z ${esc(meta.offerDate)} Stawki orientacyjne. Dokument nie jest ofertą w rozumieniu art. 66 § 1 Kodeksu cywilnego.</div>
     </div>
   </header>
 
@@ -425,7 +440,7 @@ function buildHtmlDocument(doc) {
             </tr>`;
         }).join('')}
         <tr class="total-row">
-          <td>RAZEM DO ZAPŁATY (2 równe transze po 50%: przed startem i po raporcie)</td>
+          <td>RAZEM (przykładowy podział: 50% przed startem i 50% po raporcie)</td>
           <td class="num">${esc(P.formatPLN(doc.primaryCalc.totals.netto))}</td>
           <td class="num">${esc(P.formatPLN(doc.primaryCalc.totals.vatAmount))}</td>
           <td class="num">${esc(P.formatPLN(doc.primaryCalc.totals.brutto))}</td>
@@ -472,14 +487,15 @@ function buildHtmlDocument(doc) {
     <div class="terms-box">
       <strong>Warunki realizacji i płatności</strong>
       <ul>
-        <li>Rozliczenie: 50% zaliczki przed rozpoczęciem prac, 50% po dostarczeniu gotowego raportu.</li>
+        <li>Stawki i zakres są orientacyjne. Prace zaczynają się po umowie albo pisemnym potwierdzeniu zamówienia.</li>
+        <li>Przykładowe rozliczenie: 50% przed rozpoczęciem prac, 50% po dostarczeniu raportu. Ostateczny podział określa umowa.</li>
         <li>Bieg terminu liczony w dniach roboczych od przekazania kompletu materiałów i dowodów.</li>
         <li>W cenie 1 runda uwag redakcyjnych zgłoszonych w ciągu 5 dni rob. (kolejna: 500 zł netto/h).</li>
         <li>Raport wskazuje statusy Czerwony (do usunięcia/zastąpienia) i Pomarańczowy (do zawężenia) wraz z podstawą prawną.</li>
       </ul>
     </div>
     <div class="terms-box">
-      <strong>Czego audyt nie obejmuje (wyłączenia z oferty)</strong>
+      <strong>Czego audyt nie obejmuje</strong>
       <ul>
         ${P.OFFER_DATA.EXCLUSIONS.map(e => `<li>${esc(e)}</li>`).join('')}
       </ul>
@@ -499,7 +515,7 @@ function buildHtmlDocument(doc) {
 
   <div class="page-footer">
     <span>ESG Institute · Wycena audytu greenwashingu</span>
-    <span>Dokument wygenerowany z cennika oferty Wariant B z 29 listopada 2026 r.</span>
+    <span>Dokument sporządzony kalkulatorem wyceny na podstawie informacji handlowej z ${esc(meta.offerDate)}</span>
   </div>
 </body>
 </html>`;
@@ -514,14 +530,17 @@ function renderPdf(html, outPdfPath) {
       '--disable-gpu',
       '--no-pdf-header-footer',
       `--print-to-pdf=${outPdfPath}`,
-      `file://${tmpHtml}`
+      pathToFileURL(tmpHtml).href
     ], { stdio: 'pipe' });
   } finally {
     if (fs.existsSync(tmpHtml)) fs.unlinkSync(tmpHtml);
   }
 }
 
-function generateAll() {
+function generateAll(target) {
+  target = target || 'all';
+  const out = {};
+  if (target === 'all' || target === 'erste') {
   // === 1. ERSTE LEASING S.A. (Wariant B) ===
   const ersteStandard = P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 24, evidencePages: 120 });
   const ersteCompactPlus10 = P.calculateOneOff({ mode: 'manual', packageId: 'compact', extraSubpagesPacks10: 1, evidencePages: 80 });
@@ -605,8 +624,11 @@ function generateAll() {
 
   const erstePdfPath = path.join(ROOT_DIR, 'ERSTE_LEASING', 'Wycena_Audytu_Greenwashingu_Erste_Leasing.pdf');
   renderPdf(ersteHtml, erstePdfPath);
+  out.erstePdfPath = erstePdfPath;
+  }
 
-  // === 2. MOWI ASA / Mowi Poland S.A. (Wariant B) ===
+  if (target === 'all' || target === 'mowi') {
+  // === 2. MOWI ASA / Mowi Poland S.A. ===
   const mowiComCompactEN = P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 20, english: true, evidencePages: 80 });
   const mowiComStdPL = P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 22, evidencePages: 120 });
   const mowiComStdEN = P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 22, english: true, evidencePages: 120 });
@@ -617,7 +639,8 @@ function generateAll() {
 
   const mowiHtml = buildHtmlDocument({
     title: 'Wycena audytu regulacyjnego greenwashingu — MOWI ASA / Mowi Poland S.A.',
-    subtitle: 'Wycena sporządzona wg oferty Wariant B (z 29 listopada 2026 r.) dla witryny globalnej https://mowi.com/ oraz polskiej https://mowi.com/pl/.',
+    quoteDate: '2 grudnia 2026 r.',
+    subtitle: 'Wycena sporządzona według informacji handlowej z 29 listopada 2026 r. dla witryny globalnej https://mowi.com/ oraz polskiej https://mowi.com/pl/.',
     metaCards: [
       {
         heading: 'Mowi ASA — globalna witryna (mowi.com)',
@@ -637,7 +660,7 @@ function generateAll() {
       }
     ],
     hero: {
-      kicker: 'Rekomendowany wariant dla mowi.com (22 podstrony, werdykt i zdania EN) — Wariant B',
+      kicker: 'Rekomendowany wariant dla mowi.com (22 podstrony, werdykt i zdania po angielsku)',
       title: `${mowiComStdEN.selectedPackage.name} + język angielski (+25%)`,
       description: 'Pakiet Standard (do 45 podstron, do 120 str. dowodów) z zapasem obejmuje wszystkie 22 podstrony materiału źródłowego mowi.com oraz 7 obszarów ryzyka wraz z werdyktem i zdaniami zastępczymi po angielsku dla centrali Mowi ASA.',
       bruttoLabel: `${P.formatPLN(mowiComStdEN.totals.brutto)} brutto (VAT 23%) · przy fakturze na Norwegię (0%/NP): ${P.formatPLN(mowiComStdEN.totals.netto)}`
@@ -646,7 +669,7 @@ function generateAll() {
     alerts: [
       {
         kind: 'info',
-        title: 'Zakres łączny obu serwisów w Wariancie B (mowi.com + mowi.com/pl/ = ~39–41 podstron)',
+        title: 'Zakres łączny obu serwisów (mowi.com + mowi.com/pl/ = około 39–41 podstron)',
         text: 'Pakiet Enterprise obejmuje obecnie do 3 serwisów albo 100 podstron oraz do 200 stron dowodów. Połączenie mowi.com (22 podstrony) i mowi.com/pl/ (~19 podstron) mieści się w całości w limicie Enterprise BEZ dopłaty za drugi serwis: 39 000 zł netto (PL) albo 48 750 zł netto (z EN +25%) — z rezerwą na 3. serwis lokalny (np. rynek niemiecki, gdzie EmpCo obowiązuje od 27.09.2026 r.).'
       }
     ],
@@ -701,11 +724,13 @@ function generateAll() {
 
   const mowiPdfPath = path.join(ROOT_DIR, 'MOWI', 'Wycena_Audytu_Greenwashingu_MOWI.pdf');
   renderPdf(mowiHtml, mowiPdfPath);
+  out.mowiPdfPath = mowiPdfPath;
+  }
 
-  return { erstePdfPath, mowiPdfPath };
+  return out;
 }
 
-const out = generateAll();
+const out = generateAll((process.argv[2] || 'all').toLowerCase());
 for (const [k, p] of Object.entries(out)) {
   const st = fs.statSync(p);
   console.log(`${k}: ${p} (${st.size} bytes)`);
