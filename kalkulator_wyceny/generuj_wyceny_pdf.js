@@ -47,9 +47,56 @@ function buildHtmlDocument(doc) {
   const meta = P.OFFER_DATA.meta;
   const hero = doc.hero;
   const lines = doc.primaryCalc.lineItems;
+  const money = doc.formatMoney || P.formatPLN;
+  const exclusions = doc.exclusions || P.OFFER_DATA.EXCLUSIONS;
+  const ui = Object.assign({
+    htmlLang: 'pl',
+    kicker: 'Wycena audytu greenwashingu',
+    dateLabel: 'Data wyceny',
+    quoteDate: doc.quoteDate || '2 grudnia 2026 r.',
+    basisPrefix: 'Podstawa: informacja handlowa z ',
+    basisDate: meta.offerDate,
+    basisSuffix: ' Stawki orientacyjne. Dokument nie jest ofertą w rozumieniu art. 66 § 1 Kodeksu cywilnego.',
+    nettoWord: 'netto',
+    calcHeading: 'Kalkulacja wariantu rekomendowanego (ceny netto i brutto)',
+    colItem: 'Pozycja wyceny',
+    colNet: 'Netto',
+    colVat: 'VAT',
+    colGross: 'Brutto',
+    totalLabel: 'RAZEM (przykładowy podział: 50% przed startem i 50% po raporcie)',
+    pillDelivery: 'Termin realizacji',
+    pillWorkshop: 'Warsztat z ekspertem',
+    pillEvidence: 'Limit dowodów',
+    evidenceValue: function (pages) { return 'do ' + pages + ' stron'; },
+    pillPayment: 'Zaliczka / po raporcie',
+    paymentValue: function (a, b) { return money(a) + ' / ' + money(b) + ' netto'; },
+    colVariant: 'Wariant / Opcja',
+    colScope: 'Zakres i założenia',
+    colTimeline: 'Termin',
+    colGrossVat: 'Brutto (23%)',
+    termsTitle: 'Warunki realizacji i płatności',
+    terms: [
+      'Stawki i zakres są orientacyjne. Prace zaczynają się po umowie albo pisemnym potwierdzeniu zamówienia.',
+      'Przykładowe rozliczenie: 50% przed rozpoczęciem prac, 50% po dostarczeniu raportu. Ostateczny podział określa umowa.',
+      'Bieg terminu liczony w dniach roboczych od przekazania kompletu materiałów i dowodów.',
+      'W cenie 1 runda uwag redakcyjnych zgłoszonych w ciągu 5 dni rob. (kolejna: 500 zł netto/h).',
+      'Raport wskazuje statusy Czerwony (do usunięcia/zastąpienia) i Pomarańczowy (do zawężenia) wraz z podstawą prawną.'
+    ],
+    exclusionsTitle: 'Czego audyt nie obejmuje',
+    footerLeft: 'ESG Institute · Wycena audytu greenwashingu',
+    footerRight: 'Dokument sporządzony kalkulatorem wyceny na podstawie informacji handlowej z ' + meta.offerDate
+  }, doc.ui || {});
+  const contact = Object.assign({
+    company: meta.company,
+    address: meta.address,
+    website: meta.website,
+    contactName: meta.contactName,
+    contactEmail: meta.contactEmail,
+    contactPhone: meta.contactPhone
+  }, doc.contact || {});
 
   return `<!DOCTYPE html>
-<html lang="pl">
+<html lang="${esc(ui.htmlLang)}">
 <head>
 <meta charset="utf-8" />
 <title>${esc(doc.title)}</title>
@@ -379,8 +426,8 @@ function buildHtmlDocument(doc) {
       </div>
     </div>
     <div class="doc-tag">
-      <div class="kicker">Wycena audytu greenwashingu</div>
-      <div class="date-line">Data wyceny: ${esc(doc.quoteDate || '2 grudnia 2026 r.')}<br/>Podstawa: informacja handlowa z ${esc(meta.offerDate)} Stawki orientacyjne. Dokument nie jest ofertą w rozumieniu art. 66 § 1 Kodeksu cywilnego.</div>
+      <div class="kicker">${esc(ui.kicker)}</div>
+      <div class="date-line">${esc(ui.dateLabel)}: ${esc(ui.quoteDate)}<br/>${esc(ui.basisPrefix)}${esc(ui.basisDate)}${esc(ui.basisSuffix)}</div>
     </div>
   </header>
 
@@ -404,27 +451,27 @@ function buildHtmlDocument(doc) {
         <div class="hero-desc">${esc(hero.description)}</div>
       </div>
       <div class="hero-price">
-        <div class="netto">${esc(P.formatPLN(doc.primaryCalc.totals.netto))} netto</div>
+        <div class="netto">${esc(money(doc.primaryCalc.totals.netto))} ${esc(ui.nettoWord)}</div>
         <div class="brutto">${esc(hero.bruttoLabel)}</div>
       </div>
     </div>
     <div class="hero-pills">
-      <div class="hero-pill"><span>Termin realizacji</span><strong>${esc(doc.primaryCalc.delivery.workingDaysLabel)}</strong></div>
-      <div class="hero-pill"><span>Warsztat z ekspertem</span><strong>${esc(doc.primaryCalc.delivery.workshopLabel)}</strong></div>
-      <div class="hero-pill"><span>Limit dowodów</span><strong>do ${doc.primaryCalc.delivery.evidenceLimitPages} stron</strong></div>
-      <div class="hero-pill"><span>Zaliczka / po raporcie</span><strong>${esc(P.formatPLN(doc.primaryCalc.paymentSchedule.tranche1Netto))} / ${esc(P.formatPLN(doc.primaryCalc.paymentSchedule.tranche2Netto))} netto</strong></div>
+      <div class="hero-pill"><span>${esc(ui.pillDelivery)}</span><strong>${esc(doc.primaryCalc.delivery.workingDaysLabel)}</strong></div>
+      <div class="hero-pill"><span>${esc(ui.pillWorkshop)}</span><strong>${esc(doc.primaryCalc.delivery.workshopLabel)}</strong></div>
+      <div class="hero-pill"><span>${esc(ui.pillEvidence)}</span><strong>${esc(ui.evidenceValue(doc.primaryCalc.delivery.evidenceLimitPages))}</strong></div>
+      <div class="hero-pill"><span>${esc(ui.pillPayment)}</span><strong>${esc(ui.paymentValue(doc.primaryCalc.paymentSchedule.tranche1Netto, doc.primaryCalc.paymentSchedule.tranche2Netto))}</strong></div>
     </div>
   </div>
 
   <div class="section-block">
-    <h2 class="section-heading">Kalkulacja wariantu rekomendowanego (ceny netto i brutto)</h2>
+    <h2 class="section-heading">${esc(ui.calcHeading)}</h2>
     <table class="quote-table">
       <thead>
         <tr>
-          <th>Pozycja wyceny</th>
-          <th class="num">Netto</th>
-          <th class="num">VAT (${Math.round(doc.primaryCalc.totals.vatRate * 100)}%)</th>
-          <th class="num">Brutto</th>
+          <th>${esc(ui.colItem)}</th>
+          <th class="num">${esc(ui.colNet)}</th>
+          <th class="num">${esc(ui.colVat)} (${Math.round(doc.primaryCalc.totals.vatRate * 100)}%)</th>
+          <th class="num">${esc(ui.colGross)}</th>
         </tr>
       </thead>
       <tbody>
@@ -434,16 +481,16 @@ function buildHtmlDocument(doc) {
           return `
             <tr>
               <td><strong>${esc(item.label)}</strong><span class="sub-detail">${esc(item.detail)}</span></td>
-              <td class="num">${esc(P.formatPLN(item.totalNetto))}</td>
-              <td class="num">${esc(P.formatPLN(vat))}</td>
-              <td class="num">${esc(P.formatPLN(brutto))}</td>
+              <td class="num">${esc(money(item.totalNetto))}</td>
+              <td class="num">${esc(money(vat))}</td>
+              <td class="num">${esc(money(brutto))}</td>
             </tr>`;
         }).join('')}
         <tr class="total-row">
-          <td>RAZEM (przykładowy podział: 50% przed startem i 50% po raporcie)</td>
-          <td class="num">${esc(P.formatPLN(doc.primaryCalc.totals.netto))}</td>
-          <td class="num">${esc(P.formatPLN(doc.primaryCalc.totals.vatAmount))}</td>
-          <td class="num">${esc(P.formatPLN(doc.primaryCalc.totals.brutto))}</td>
+          <td>${esc(ui.totalLabel)}</td>
+          <td class="num">${esc(money(doc.primaryCalc.totals.netto))}</td>
+          <td class="num">${esc(money(doc.primaryCalc.totals.vatAmount))}</td>
+          <td class="num">${esc(money(doc.primaryCalc.totals.brutto))}</td>
         </tr>
       </tbody>
     </table>
@@ -461,11 +508,11 @@ function buildHtmlDocument(doc) {
     <table class="quote-table">
       <thead>
         <tr>
-          <th>Wariant / Opcja</th>
-          <th>Zakres i założenia</th>
-          <th class="num">Termin</th>
-          <th class="num">Netto</th>
-          <th class="num">Brutto (23%)</th>
+          <th>${esc(ui.colVariant)}</th>
+          <th>${esc(ui.colScope)}</th>
+          <th class="num">${esc(ui.colTimeline)}</th>
+          <th class="num">${esc(ui.colNet)}</th>
+          <th class="num">${esc(ui.colGrossVat)}</th>
         </tr>
       </thead>
       <tbody>
@@ -474,8 +521,8 @@ function buildHtmlDocument(doc) {
             <td><strong>${esc(v.name)}</strong></td>
             <td>${esc(v.scope)}</td>
             <td class="num">${esc(v.timeline)}</td>
-            <td class="num"><strong>${esc(P.formatPLN(v.calc.totals.netto))}</strong></td>
-            <td class="num">${esc(P.formatPLN(v.calc.totals.brutto))}</td>
+            <td class="num"><strong>${esc(money(v.calc.totals.netto))}</strong></td>
+            <td class="num">${esc(money(v.calc.totals.brutto))}</td>
           </tr>
         `).join('')}
       </tbody>
@@ -485,37 +532,33 @@ function buildHtmlDocument(doc) {
 
   <div class="terms-grid">
     <div class="terms-box">
-      <strong>Warunki realizacji i płatności</strong>
+      <strong>${esc(ui.termsTitle)}</strong>
       <ul>
-        <li>Stawki i zakres są orientacyjne. Prace zaczynają się po umowie albo pisemnym potwierdzeniu zamówienia.</li>
-        <li>Przykładowe rozliczenie: 50% przed rozpoczęciem prac, 50% po dostarczeniu raportu. Ostateczny podział określa umowa.</li>
-        <li>Bieg terminu liczony w dniach roboczych od przekazania kompletu materiałów i dowodów.</li>
-        <li>W cenie 1 runda uwag redakcyjnych zgłoszonych w ciągu 5 dni rob. (kolejna: 500 zł netto/h).</li>
-        <li>Raport wskazuje statusy Czerwony (do usunięcia/zastąpienia) i Pomarańczowy (do zawężenia) wraz z podstawą prawną.</li>
+        ${ui.terms.map(item => `<li>${esc(item)}</li>`).join('')}
       </ul>
     </div>
     <div class="terms-box">
-      <strong>Czego audyt nie obejmuje</strong>
+      <strong>${esc(ui.exclusionsTitle)}</strong>
       <ul>
-        ${P.OFFER_DATA.EXCLUSIONS.map(e => `<li>${esc(e)}</li>`).join('')}
+        ${exclusions.map(e => `<li>${esc(e)}</li>`).join('')}
       </ul>
     </div>
   </div>
 
   <div class="contact-banner">
     <div>
-      <strong>${esc(meta.company)}</strong><br/>
-      ${esc(meta.address)} · ${esc(meta.website)}
+      <strong>${esc(contact.company)}</strong><br/>
+      ${esc(contact.address)} · ${esc(contact.website)}
     </div>
     <div class="contact-right">
-      <strong>${esc(meta.contactName)}</strong><br/>
-      ${esc(meta.contactEmail)} · ${esc(meta.contactPhone)}
+      <strong>${esc(contact.contactName)}</strong><br/>
+      ${esc(contact.contactEmail)} · ${esc(contact.contactPhone)}
     </div>
   </div>
 
   <div class="page-footer">
-    <span>ESG Institute · Wycena audytu greenwashingu</span>
-    <span>Dokument sporządzony kalkulatorem wyceny na podstawie informacji handlowej z ${esc(meta.offerDate)}</span>
+    <span>${esc(ui.footerLeft)}</span>
+    <span>${esc(ui.footerRight)}</span>
   </div>
 </body>
 </html>`;
@@ -727,7 +770,218 @@ function generateAll(target) {
   out.mowiPdfPath = mowiPdfPath;
   }
 
+  if (target === 'all' || target === 'mowi-en') {
+    const enStd = localizeCalcEn(P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 22, english: true, evidencePages: 120 }));
+    const enStdPl = localizeCalcEn(P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 22, evidencePages: 120 }));
+    const enCompact = localizeCalcEn(P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 20, english: true, evidencePages: 80 }));
+    const enPoland = localizeCalcEn(P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 19, evidencePages: 80 }));
+    const enBoth = localizeCalcEn(P.calculateOneOff({ mode: 'manual', packageId: 'enterprise', evidencePages: 200 }));
+    const enBothEn = localizeCalcEn(P.calculateOneOff({ mode: 'manual', packageId: 'enterprise', english: true, evidencePages: 200 }));
+    const enExpress = localizeCalcEn(P.calculateOneOff({ mode: 'scope', scopeType: 'website', sites: 1, subpages: 22, english: true, express: true, evidencePages: 120 }));
+
+    const mowiEnHtml = buildHtmlDocument({
+      title: 'Pricing of a regulatory greenwashing audit — MOWI ASA / Mowi Poland S.A.',
+      subtitle: 'Pricing prepared from the commercial information of 29 November 2026 for the global website https://mowi.com/ and the Polish website https://mowi.com/pl/.',
+      formatMoney: formatMoneyEn,
+      exclusions: [
+        'Assurance of ESG reports and the audit of financial statements.',
+        'Reconstruction of a life-cycle assessment (LCA), or calculation of a carbon footprint.',
+        'Preparation of submissions to the Polish competition authority (UOKiK) and of opinions for contentious proceedings.',
+        'A guarantee that a regulator will not challenge the communication.'
+      ],
+      ui: {
+        htmlLang: 'en',
+        kicker: 'Greenwashing audit pricing',
+        dateLabel: 'Pricing date',
+        quoteDate: '2 December 2026',
+        basisPrefix: 'Basis: commercial information of ',
+        basisDate: '29 November 2026.',
+        basisSuffix: ' Indicative rates. This document is not an offer within the meaning of Article 66 § 1 of the Polish Civil Code.',
+        nettoWord: 'net',
+        calcHeading: 'Calculation of the recommended option (net and gross)',
+        colItem: 'Pricing item',
+        colNet: 'Net',
+        colVat: 'VAT',
+        colGross: 'Gross',
+        totalLabel: 'TOTAL (illustrative split: 50% before the start and 50% on delivery of the report)',
+        pillDelivery: 'Delivery time',
+        pillWorkshop: 'Expert workshop',
+        pillEvidence: 'Evidence limit',
+        evidenceValue: function (pages) { return 'up to ' + pages + ' pages'; },
+        pillPayment: 'Advance / on delivery',
+        paymentValue: function (a, b) { return formatMoneyEn(a) + ' / ' + formatMoneyEn(b) + ' net'; },
+        colVariant: 'Option',
+        colScope: 'Scope and assumptions',
+        colTimeline: 'Timing',
+        colGrossVat: 'Gross (23%)',
+        termsTitle: 'Delivery and payment',
+        terms: [
+          'The rates and the scope are indicative. Work starts after a contract or a written confirmation of the order.',
+          'Illustrative settlement: 50% before work starts and 50% on delivery of the report. The contract sets the final split.',
+          'The time limit runs in working days from handover of the complete materials and evidence.',
+          'The fee includes one round of editorial comments submitted within 5 working days (a further round: PLN 500 net per hour).',
+          'The report marks findings as Red (to be removed or replaced) and Amber (to be narrowed), together with the legal basis.'
+        ],
+        exclusionsTitle: 'What the audit does not cover',
+        footerLeft: 'ESG Institute · Greenwashing audit pricing',
+        footerRight: 'Document prepared by the pricing calculator from the commercial information of 29 November 2026'
+      },
+      contact: {
+        address: 'Rondo ONZ 1, 10th floor, 00-124 Warsaw'
+      },
+      metaCards: [
+        {
+          heading: 'Mowi ASA — global website (mowi.com)',
+          bodyHtml: `<ul>
+            <li><strong>Entity:</strong> Mowi ASA, Bergen, Norway (Oslo Stock Exchange, 26 countries).</li>
+            <li><strong>Scope:</strong> 1 English-language website, <strong>20 subpages in the report</strong> (22 in the source material), <strong>7 areas of risk</strong> (EU food law: Regulations 1169/2011, 1924/2006, 432/2012 and 2018/848, and the UPNPR/UZNK).</li>
+            <li>The Annual Report 2025 and the ESG Library are outside the review (evidence up to 120 pages in the Standard package).</li>
+          </ul>`
+        },
+        {
+          heading: 'Mowi Poland S.A. — Polish website (mowi.com/pl/)',
+          bodyHtml: `<ul>
+            <li><strong>Entity:</strong> Mowi Poland S.A., processing plant in Ustka.</li>
+            <li><strong>Scope:</strong> 1 Polish-language website, <strong>about 19 unique subpages</strong> (About us, Products, Mowi Feed, Mowi Farming, Sustainability, Careers), <strong>13 findings</strong> (EmpCo/ECGT, the UPNPR, the UZNK, Regulations 1169/2011 and 2018/848).</li>
+            <li>The group annual report is outside the review (evidence up to 80 pages in Compact).</li>
+          </ul>`
+        }
+      ],
+      hero: {
+        kicker: 'Recommended option for mowi.com (22 subpages, verdict and wording in English)',
+        title: enStd.selectedPackage.name + ' + English (+25%)',
+        description: 'The Standard package (up to 45 subpages and up to 120 pages of evidence) covers, with room to spare, all 22 subpages of the mowi.com source material and the 7 areas of risk, together with the verdict and the replacement sentences in English for Mowi ASA headquarters.',
+        bruttoLabel: formatMoneyEn(enStd.totals.brutto) + ' gross (VAT 23%) · if invoiced to Norway (0% / outside the scope of Polish VAT): ' + formatMoneyEn(enStd.totals.netto)
+      },
+      primaryCalc: enStd,
+      alerts: [
+        {
+          kind: 'info',
+          title: 'Combined scope of both websites (mowi.com + mowi.com/pl/ = about 39–41 subpages)',
+          text: 'The Enterprise package currently covers up to 3 websites or 100 subpages, and up to 200 pages of evidence. mowi.com (22 subpages) and mowi.com/pl/ (about 19 subpages) fit entirely within the Enterprise limit, with no surcharge for the second website: PLN 39,000 net (Polish-language report) or PLN 48,750 net (with English at +25%), and with capacity left for a third local website (for example the German market, where EmpCo has applied since 27 September 2026).'
+        }
+      ],
+      variantsHeading: 'Comparison of all pricing options for MOWI',
+      variants: [
+        {
+          name: 'Option S1: mowi.com Standard (22 subpages, report in Polish)',
+          scope: '1 website (mowi.com), Standard (up to 45 subpages), 90-minute workshop, up to 120 pages of evidence.',
+          timeline: enStdPl.delivery.workingDaysLabel,
+          calc: enStdPl
+        },
+        {
+          name: 'Option S2: mowi.com Standard + English (+25%) — recommended',
+          scope: 'As S1, plus the verdict and safe wording in English for Mowi ASA (+25%).',
+          timeline: enStd.delivery.workingDaysLabel,
+          calc: enStd,
+          highlight: true
+        },
+        {
+          name: 'Option C1: mowi.com Compact + English (exactly 20 subpages)',
+          scope: 'Compact (a limit of exactly 20 subpages, 80 pages of evidence, 60-minute workshop) + English (+25%).',
+          timeline: enCompact.delivery.workingDaysLabel,
+          calc: enCompact
+        },
+        {
+          name: 'Option PL: mowi.com/pl/ Compact (Mowi Poland, about 19 subpages, report in Polish)',
+          scope: '1 website (mowi.com/pl/), Compact (up to 20 subpages), 60-minute workshop, up to 80 pages of evidence.',
+          timeline: enPoland.delivery.workingDaysLabel,
+          calc: enPoland
+        },
+        {
+          name: 'Option E1: both websites, Enterprise (mowi.com + /pl/, about 41 subpages, Polish)',
+          scope: 'Enterprise (up to 3 websites / 100 subpages), 3-hour workshop, up to 200 pages of evidence (no surcharge for the second website).',
+          timeline: enBoth.delivery.workingDaysLabel,
+          calc: enBoth
+        },
+        {
+          name: 'Option E2: both websites, Enterprise + English (+25%)',
+          scope: 'Enterprise for both websites (about 41 subpages), plus the verdict and proposed sentences in English (+25%).',
+          timeline: enBothEn.delivery.workingDaysLabel,
+          calc: enBothEn
+        },
+        {
+          name: 'Option S2 Express: mowi.com Standard with English (+25%) and Express (+40%)',
+          scope: 'Half the delivery time (5 working days, workshop not included in the fee, after the slot is confirmed).',
+          timeline: enExpress.delivery.workingDaysLabel,
+          calc: enExpress
+        }
+      ],
+      addonsFooterNote: 'Pro subscription option (PLN 11,900 net per month, 40 units, up to 2 brands): a full website audit at a 40% discount (Standard PLN 13,800 instead of PLN 23,000; Enterprise PLN 23,400 instead of PLN 39,000), and 2 differential scans of up to 45 subpages a year included in the fee.'
+    });
+
+    const mowiEnPdfPath = path.join(ROOT_DIR, 'MOWI', 'Wycena_Audytu_Greenwashingu_MOWI_EN.pdf');
+    renderPdf(mowiEnHtml, mowiEnPdfPath);
+    out.mowiEnPdfPath = mowiEnPdfPath;
+  }
+
   return out;
+}
+
+function formatMoneyEn(amount) {
+  const rounded = Math.round((Number(amount) + Number.EPSILON) * 100) / 100;
+  const hasFraction = Math.abs(rounded - Math.round(rounded)) > 0.001;
+  const formatted = rounded.toLocaleString('en-GB', {
+    minimumFractionDigits: hasFraction ? 2 : 0,
+    maximumFractionDigits: 2
+  });
+  return 'PLN ' + formatted;
+}
+
+function localizeCalcEn(calc) {
+  const packages = {
+    'Audyt strony www Standard': {
+      name: 'Website audit — Standard',
+      includedSummary: 'Up to 45 subpages (1 website). Evidence up to 120 pages. Expert workshop of 90 minutes.'
+    },
+    'Audyt strony www Compact': {
+      name: 'Website audit — Compact',
+      includedSummary: 'Up to 20 subpages (1 website). Evidence up to 80 pages. Expert workshop of 60 minutes.'
+    },
+    'Audyt strony www Enterprise': {
+      name: 'Website audit — Enterprise',
+      includedSummary: 'Up to 3 websites or 100 subpages. Evidence up to 200 pages. Expert workshop of 3 hours.'
+    }
+  };
+  const copy = JSON.parse(JSON.stringify(calc));
+  const mapped = packages[copy.selectedPackage.name];
+  if (mapped) {
+    copy.selectedPackage.name = mapped.name;
+    copy.selectedPackage.includedSummary = mapped.includedSummary;
+  }
+  copy.lineItems = copy.lineItems.map((item) => {
+    if (item.id === 'base_package' && mapped) {
+      return Object.assign({}, item, { label: mapped.name, detail: mapped.includedSummary });
+    }
+    if (item.id === 'english') {
+      const scope = Math.round((item.totalNetto / 0.25 + Number.EPSILON) * 100) / 100;
+      return Object.assign({}, item, {
+        label: 'Verdict and proposed wording in English (+25%)',
+        detail: '25% of the audit-scope value (' + formatMoneyEn(scope) + ')'
+      });
+    }
+    if (item.id === 'express') {
+      const scope = Math.round((item.totalNetto / 0.4 + Number.EPSILON) * 100) / 100;
+      return Object.assign({}, item, {
+        label: 'Express delivery: half the standard timeline (+40%)',
+        detail: '40% of the audit-scope value (' + formatMoneyEn(scope) + '), subject to confirmation of the slot'
+      });
+    }
+    return item;
+  });
+  const daysMatch = String(copy.delivery.workingDaysLabel).match(/^(\d+)/);
+  if (daysMatch) {
+    const n = Number(daysMatch[1]);
+    copy.delivery.workingDaysLabel = n + (n === 1 ? ' working day' : ' working days');
+  }
+  const workshops = {
+    'Brak w pakiecie': 'Not included',
+    '90 minut': '90 minutes',
+    '60 minut': '60 minutes',
+    '3 godziny': '3 hours'
+  };
+  copy.delivery.workshopLabel = workshops[copy.delivery.workshopLabel] || copy.delivery.workshopLabel;
+  return copy;
 }
 
 const out = generateAll((process.argv[2] || 'all').toLowerCase());
