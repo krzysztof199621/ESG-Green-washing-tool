@@ -3,7 +3,7 @@
 
 Skład kolejnych raportów: sklad_raportu.py i wzory/WZOR_raport.docx.
 Ten generator zachowuje dotychczasowy skład raportu Libra do czasu przebudowy.
-Werdykt według INSTRUKCJA_GENEROWANIA_RAPORTOW.md: do 27.09.2027 czarna lista
+Werdykt według Audyt PL.md: do 27.09.2027 czarna lista
 EmpCo jest przyszłym standardem. Social washing: knowledge/12_social_washing.md.
 """
 

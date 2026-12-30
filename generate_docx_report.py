@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Raport audytu greenwashingu LIBRA PARTNERS — forma wg INSTRUKCJA_GENEROWANIA_RAPORTOW.md.
+"""Raport audytu greenwashingu LIBRA PARTNERS — forma wg Audyt PL.md.
 
 Wersja pełna i wersja okrojona (jedno naruszenie, jeden przypadek; w pozostałych
 pozycjach listy czytelne jest tylko ryzyko, a punkty 4–6 pokazują po jednej pozycji).

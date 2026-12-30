@@ -1,7 +1,7 @@
 # Baza wiedzy: zapobieganie greenwashingowi
 
 Źródło listy aktów: `Przepisy.docx` + źródła uzupełniające (FAQ Komisji, CPC, UOKiK 2025–2026, Sejm/Senat 2799/825, UCPD Guidance, LEED v4.1, Twoje PDF-y ISAP).  
-Stan katalogu źródeł środowiskowych: **15 września 2026**. Kalendarz EmpCo zaktualizowany **30 października 2026**: ustawa z 4 września 2026 r. (Dz.U. 2026 poz. 1353) ogłoszona 19 października 2026 r., wejście w życie 27 września 2027 r. Raport audytu greenwashingu: `../INSTRUKCJA_GENEROWANIA_RAPORTOW.md`.  
+Stan katalogu źródeł środowiskowych: **15 września 2026**. Kalendarz EmpCo zaktualizowany **30 października 2026**: ustawa z 4 września 2026 r. (Dz.U. 2026 poz. 1353) ogłoszona 19 października 2026 r., wejście w życie 27 września 2027 r. Raport audytu greenwashingu: `../Audyt PL.md`.  
 Moduł social washingu w audycie stron i materiałów marketingowych: **30 października 2026**, plik [`knowledge/12_social_washing.md`](knowledge/12_social_washing.md).  
 Pełne oryginały: `sources/originals/`. Wyciągi: `sources/extracts/`.
 

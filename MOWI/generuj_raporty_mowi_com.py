@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generator materiału wejściowego oraz raportów (pełnego i skróconego) dla MOWI ASA (https://mowi.com/).
 
-Zgodny z INSTRUKCJA_GENEROWANIA_RAPORTOW.md, .cursor/rules/greenwashing-raport.mdc,
+Zgodny z Audyt PL.md, .cursor/rules/greenwashing-raport.mdc,
 składem pełnym ReportDoc (sklad_raportu.py) oraz składem raportu skróconego (generuj_raport_skrocony.py).
 Stan witryny i prawa: 24 listopada 2026 r.
 """

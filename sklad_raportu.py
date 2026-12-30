@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Skład graficzny raportu audytu greenwashingu.
 
-Wiążący opis jest w INSTRUKCJA_GENEROWANIA_RAPORTOW.md.
+Wiążący opis jest w Audyt PL.md.
 Otwarty wzór formy: wzory/WZOR_raport.docx (generuj_wzor_raportu.py).
 Przykład wypełniony: LESNA_PRZESTRZEN/Raport_Audytu_Greenwashingu_Fundacja_Lesna_Przestrzen.docx.
 

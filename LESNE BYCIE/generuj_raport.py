@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Raport audytu greenwashingu i social washingu: Leśne Bycie (lesnebycie.pl).
 
-Forma według INSTRUKCJA_GENEROWANIA_RAPORTOW.md oraz wzorca
+Forma według Audyt PL.md oraz wzorca
 wzory/WZOR_raport_Libra_Partners.docx. Treść dotyczy wyłącznie tej witryny.
 """
 

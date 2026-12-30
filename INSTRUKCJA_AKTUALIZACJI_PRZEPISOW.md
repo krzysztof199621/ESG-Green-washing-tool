@@ -2,16 +2,16 @@
 
 Ten plik jest wiążącą procedurą komendy **Sprawdź nowe przepisy**. Przed odpowiedzią odczytaj go i wykonaj. Dotyczy też prośby wprost równoważnej: sprawdź, czy od ostatniej aktualizacji bazy doszły nowe przepisy o twierdzeniach środowiskowych.
 
-Samo sprawdzenie niczego nie zmienia. Do odpowiedzi użytkownika nie edytuj `knowledge-base/`, `rules.json`, `INSTRUKCJA_GENEROWANIA_RAPORTOW.md` ani reguły raportu. Wdrożenie zaczyna się dopiero po zgodzie.
+Samo sprawdzenie niczego nie zmienia. Do odpowiedzi użytkownika nie edytuj `knowledge-base/`, `rules.json`, `Audyt PL.md` ani reguły raportu. Wdrożenie zaczyna się dopiero po zgodzie.
 
-Przy pisaniu raportu audytu stosuj `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`. Tej procedury przy raporcie nie uruchamiaj.
+Przy pisaniu raportu audytu stosuj `Audyt PL.md`. Tej procedury przy raporcie nie uruchamiaj.
 
 # CO JEST „NOWYM PRZEPISEM”
 
 Pozycja trafia do odpowiedzi, gdy spełnia oba warunki:
 
 1. Jest ustanowiona albo ogłoszona po dacie `knowledge/rules.json` → `meta.as_of` (albo jest zmianą aktu z listy nadzorowanej po tej dacie).
-2. Jej publikatora nie ma jeszcze w `knowledge/`, w `rules.json` ani w `INSTRUKCJA_GENEROWANIA_RAPORTOW.md`.
+2. Jej publikatora nie ma jeszcze w `knowledge/`, w `rules.json` ani w `Audyt PL.md`.
 
 Ustawa z 4 września 2026 r. (Dz.U. 2026 poz. 1353, ogłoszenie 19 października 2026 r., wejście w życie 27 września 2027 r.) jest już opisana. Nie zgłaszaj jej ponownie.
 

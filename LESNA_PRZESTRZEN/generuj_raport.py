@@ -2,7 +2,7 @@
 """Audyt greenwashingu i social washingu: Fundacja Leśna Przestrzeń.
 
 Skład jak sklad_raportu.py i wzory/WZOR_raport.docx.
-Forma według INSTRUKCJA_GENEROWANIA_RAPORTOW.md.
+Forma według Audyt PL.md.
 Stan witryny i prawa: 7 listopada 2026 r.
 """
 
