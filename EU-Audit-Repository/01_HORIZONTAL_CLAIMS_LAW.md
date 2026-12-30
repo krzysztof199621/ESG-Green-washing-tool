@@ -1,0 +1,112 @@
+# Horizontal Union law on environmental and social claims
+
+Status date: **30 December 2026**.  
+Primary sources: Directive 2005/29/EC; Directive (EU) 2019/2161; Directive (EU) 2024/825; Directive 2011/83/EU; Directive 2006/114/EC; Commission services Q&A, September 2026 update.
+
+## 1. Unfair Commercial Practices Directive 2005/29/EC
+
+**Scope.** Business-to-consumer commercial practices before, during and after a transaction in relation to a product. Article 3(1).  
+**B2B.** Outside UCPD. Some Member States extend consumer-style rules to B2B. That extension is national, not Union harmonisation.
+
+### General prohibition — Article 5
+
+A commercial practice is unfair if it is contrary to professional diligence and materially distorts the economic behaviour of the average consumer. Misleading and aggressive practices are unfair without a separate professional-diligence test.
+
+### Misleading action — Article 6
+
+A practice is misleading if it contains false information, or if it deceives or is likely to deceive the average consumer **even if the information is factually correct**, in relation to the listed elements, and causes or is likely to cause a transactional decision the consumer would not otherwise have taken.
+
+After EmpCo, Article 6(1)(b) lists, among the main characteristics of a product: **environmental or social characteristics** and **circularity aspects, such as durability, reparability or recyclability**.
+
+Article 6(2), after EmpCo, treats as misleading, on a case-by-case basis:
+
+- **(c)** marketing goods as identical in different Member States when composition or characteristics differ significantly, unless justified by legitimate and objective factors. This is the dual-quality rule from Directive (EU) 2019/2161. EmpCo recital 14 confirms that the new greenwashing rules also apply to such dual-quality practices where environmental or social presentation differs.
+- **(d)** an environmental claim related to **future environmental performance** without clear, objective, publicly available and verifiable commitments, set out in a detailed and realistic implementation plan with measurable, time-bound targets and allocated resources, regularly verified by an independent third-party expert whose findings are available to consumers.
+- **(e)** advertising benefits that are **irrelevant** and do not result from any feature of the product or business. Recital 5 gives examples: bottled water claimed to be gluten-free; paper sheets claimed not to contain plastic.
+
+### Misleading omission — Article 7
+
+Omitting material information that the average consumer needs to take an informed transactional decision is misleading. Hiding that information, or presenting it in an unclear, unintelligible, ambiguous or untimely way, is also a misleading omission.
+
+After EmpCo, Article 7(7): if a trader provides a **comparison service** on environmental or social characteristics or circularity aspects, material information includes the comparison method, the products and suppliers compared, and the measures that keep the information up to date.
+
+### Burden of proof — Article 12(a)
+
+The trader must be able to furnish evidence of the accuracy of factual claims.
+
+### Average consumer
+
+The test is the presumed expectation of an average consumer who is reasonably well informed and reasonably observant and circumspect. It is not a statistical survey. Article 5(3) protects groups that are particularly vulnerable.
+
+### Existing blacklist points that still matter for ESG claims
+
+- Point 2: displaying a trust mark, quality mark or equivalent without having obtained the necessary authorisation.
+- Point 4: claiming that a trader, a commercial practice or a product has been approved, endorsed or authorised by a public or private body when this is not the case, or without complying with the terms of the approval.
+- Point 10: presenting rights given to consumers in law as a distinctive feature of the offer.
+- Point 28, and related rules: direct exhortation to children to buy, or to persuade adults to buy.
+
+Omnibus rules on fake or unverified consumer reviews and on ranking transparency remain in force. A review campaign that presents customers as confirming an “eco” or “ethical” claim must meet those rules.
+
+## 2. Directive (EU) 2024/825 — EmpCo / ECGT
+
+**Full title:** Directive (EU) 2024/825 of 28 February 2024 amending Directives 2005/29/EC and 2011/83/EU as regards empowering consumers for the green transition.  
+**OJ:** L, 2024/825, 6 March 2024.  
+**Transposition:** 27 March 2026. **Application of national measures:** 27 September 2026.
+
+### New definitions in Article 2 UCPD
+
+| Point | Term | Audit use |
+|---|---|---|
+| (o) | Environmental claim | Any voluntary commercial message, including implied visuals, brand names and product names, that states or implies a positive, zero, lesser or improved environmental impact |
+| (p) | Generic environmental claim | Written or oral environmental claim, not on a sustainability label, whose specification is not given in clear and prominent terms on the same medium |
+| (q) | Sustainability label | Voluntary trust mark or quality mark promoting environmental or social characteristics, or both. Mandatory labels are excluded |
+| (r) | Certification scheme | Third-party verification; publicly available terms; open access; stakeholder-developed criteria; non-compliance procedures; monitoring by a competent third party independent of the scheme owner and the trader |
+| (s) | Recognised excellent environmental performance | EU Ecolabel, or an officially recognised national or regional EN ISO 14024 type I scheme, or top performance under other Union law |
+
+### What the Commission FAQ clarifies, without binding force
+
+- Corporate sustainability reports addressed to investors are typically outside UCPD. Reusing a figure from the report in consumer advertising brings the advertisement inside UCPD.
+- A corporate website is assessed case by case. If it addresses consumers or promotes the brand to consumers, UCPD applies.
+- “Green” or “blue” in a brand name is not automatically an environmental claim. If the average consumer would expect an environmental benefit, it is an environmental claim, including for registered trade marks.
+- Images of leaves, water drops, forests or green backgrounds can be implied environmental claims. An implied visual claim, standing alone, is not a **generic** environmental claim, because “generic” is limited to written or oral claims. A written claim combined with such visuals can be generic.
+- A generic claim ceases to be generic if the specification is clear and prominent **on the same medium**. A QR code or a website page reached from a pack is a different medium unless the specification is on that same pack, advertisement or online interface.
+- If there is no space to specify the claim, the claim should generally not be made. This restates UCPD Guidance 2021, section 4.1.1.4.
+- Recital 10: “conscious”, “sustainable” or “responsible” cannot be justified by environmental excellence alone, because those words also suggest social characteristics.
+- Existing products and packaging already on shelves on 27 September 2026 are covered. Practical options include stickers or point-of-sale correction. Authorities may consider reasonable efforts. The CPC network published a common understanding on old stock.
+
+## 3. Consumer Rights Directive 2011/83/EU after EmpCo
+
+These duties apply when the communication is pre-contractual information or an invitation to purchase, not when it is a brand blog with no product offer.
+
+For goods, digital content and digital services, the trader must provide, where the conditions in the Directive are met:
+
+- a harmonised notice on the legal guarantee of conformity;
+- a harmonised label where the producer offers a commercial guarantee of durability of more than two years covering the entire good, at no extra cost, and has made that information available;
+- the minimum period of software updates, where made available;
+- the reparability score, where a Union score exists for that good; otherwise, if the producer made the information available, spare-part availability and estimated cost, repair instructions and repair restrictions;
+- environmentally friendly delivery options, where available, in distance contracts.
+
+A durability or repair advertisement that contradicts the information the trader must give at the point of sale is also a UCPD issue.
+
+## 4. Misleading and Comparative Advertising Directive 2006/114/EC
+
+**Misleading advertising (B2B).** Advertising that deceives or is likely to deceive traders and is likely to affect their economic behaviour or to injure a competitor. Article 2(b) and Article 3. Characteristics include nature, composition, method of manufacture, origin, and test results. Awards and distinctions of the advertiser are also covered.
+
+**Comparative advertising (B2B and B2C).** Permitted only if all Article 4 conditions are met, including: not misleading; same needs or purpose; objective comparison of material, relevant, verifiable and representative features; no denigration; no unfair advantage of reputation; no confusion.
+
+“More sustainable than brand X” or “the only ethical employer in the sector” is comparative advertising when a competitor is identified expressly or by implication.
+
+## 5. Dual quality across Member States
+
+A multi-country company that sells “the same” product with different composition, while using the same green or ethical presentation, must check Article 6(2)(c) UCPD. A claim that is true for the German SKU and false for the Polish SKU is a finding in the Member State where the false presentation reaches consumers, and a cross-border finding if both presentations run under one campaign.
+
+## 6. Always-on questions for any claim
+
+1. Is the statement a fact or an evaluation?
+2. What is the scope: whole product, one component, one site, one country, the whole group?
+3. Is the benefit material, or is it a legal requirement or a trivial feature?
+4. Is the evidence dated, scoped and available for the same market and the same SKU?
+5. Does the same medium carry the specification?
+6. Do visuals enlarge the claim beyond the words?
+7. Is the audience a consumer, a trader or an investor?
+8. Is the same claim used in more than one Member State, and is it true in each of them?

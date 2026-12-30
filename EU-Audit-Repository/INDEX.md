@@ -1,0 +1,80 @@
+# Catalogue of Union acts
+
+Status date: **30 December 2026**.  
+Official texts: EUR-Lex. CELEX numbers below are the identifiers to open.  
+A directive is the Union standard for this audit. National transposition remains a second-layer check. A regulation binds directly in every Member State.
+
+## Horizontal claim rules
+
+| ID | Act | CELEX / identifier | Form | Status on 30 Dec 2026 | Role in the audit |
+|---|---|---|---|---|---|
+| ucpd | Directive 2005/29/EC Unfair Commercial Practices | 32005L0029 | Directive, full harmonisation for B2C | In force | Core test for misleading environmental and social claims |
+| omnibus | Directive (EU) 2019/2161 | 32019L2161 | Directive | Applied from 28 May 2022 | Dual quality; reviews; ranking; fines floor of at least 4% of turnover for widespread infringements |
+| ecgt | Directive (EU) 2024/825 EmpCo / ECGT | 32024L0825 | Directive amending UCPD and CRD | Transposition due 27 Mar 2026; national measures to apply from **27 Sep 2026** | Blacklist, definitions, future-performance claims, social characteristics, durability and repair information |
+| crd | Directive 2011/83/EU Consumer Rights, as amended | 32011L0083 | Directive | In force, including EmpCo amendments | Pre-contract information on durability, repair, updates, environmentally friendly delivery |
+| mcad | Directive 2006/114/EC Misleading and Comparative Advertising | 32006L0114 | Directive | In force | B2B misleading advertising; comparative advertising also B2C |
+| cpc | Regulation (EU) 2017/2394 Consumer Protection Cooperation | 32017R2394 | Regulation | In force | Coordinated enforcement of widespread infringements |
+| rad | Directive (EU) 2020/1828 Representative Actions | 32020L1828 | Directive | In force | Qualified entities may sue for injunctive and redress measures |
+| gdpr | Regulation (EU) 2016/679 | 32016R0679 | Regulation | Applied from 25 May 2018 | Campaigns using identifiable people, including diversity imagery |
+| avmsd | Directive 2010/13/EU as amended by (EU) 2018/1808 | 32010L0013 | Directive | In force | Audiovisual commercial communications, including minors |
+
+## Food, organic, packaging, deforestation
+
+| ID | Act | CELEX | Form | Status on 30 Dec 2026 | Role |
+|---|---|---|---|---|---|
+| fir | Regulation (EU) No 1169/2011 food information | 32011R1169 | Regulation | In force | Article 7: food information and advertising must not mislead |
+| organic | Regulation (EU) 2018/848 organic production | 32018R0848 | Regulation | In force | Article 30: “organic”, “bio”, “eco” reserved for compliant agricultural products |
+| nhcr | Regulation (EC) No 1924/2006 nutrition and health claims | 32006R1924 | Regulation | In force | Health and nutrition claims only if authorised or compliant with the Regulation |
+| ppwr | Regulation (EU) 2025/40 Packaging and Packaging Waste | 32025R0040 | Regulation | General application from **12 Aug 2026**. Several design duties apply later, mainly from 2030 | Article 14: packaging environmental claims only above the Regulation’s minimum, with stated scope |
+| eudr | Regulation (EU) 2023/1115 deforestation-free products, as amended by (EU) 2025/2650 | 32023R1115 / 32025R2650 | Regulation | Main obligations from **30 Dec 2026** for large and medium operators; **30 Jun 2027** for other micro and small operators | “Deforestation-free” claims need due diligence evidence |
+
+## Products, circularity, repair
+
+| ID | Act | CELEX | Form | Status on 30 Dec 2026 | Role |
+|---|---|---|---|---|---|
+| ecolabel | Regulation (EC) No 66/2010 EU Ecolabel | 32010R0066 | Regulation | In force | One route to “recognised excellent environmental performance” |
+| energy | Regulation (EU) 2017/1369 energy labelling | 32017R1369 | Regulation | In force | Top class may support a generic claim such as “energy efficient” |
+| espr | Regulation (EU) 2024/1781 Ecodesign for Sustainable Products | 32024R1781 | Regulation | In force. Destruction ban for unsold apparel, accessories and footwear applies to large companies from **19 Jul 2026** | DPP later; circularity storytelling must match unsold-stock practice |
+| r2r | Directive (EU) 2024/1799 Right to Repair | 32024L1799 | Directive | Transposition and application from **31 Jul 2026** | Repair claims must match a real repair offer for listed goods |
+| sale | Directive (EU) 2019/771 sale of goods | 32019L0771 | Directive | In force | Legal guarantee; commercial guarantee of durability |
+
+## Finance
+
+| ID | Act | CELEX | Form | Status on 30 Dec 2026 | Role |
+|---|---|---|---|---|---|
+| sfdr | Regulation (EU) 2019/2088 SFDR | 32019R2088 | Regulation | In force. Article 8 and Article 9 remain the current product categories | Marketing must not contradict SFDR disclosures (Article 13) |
+| taxonomy | Regulation (EU) 2020/852 Taxonomy | 32020R0852 | Regulation | In force | Alignment requires substantial contribution, DNSH, minimum safeguards and technical screening |
+| esma_names | ESMA Guidelines on funds’ names using ESG or sustainability-related terms | ESMA34-472-373 | Guidelines | In application | 80% threshold and exclusions for named funds |
+| esa_gw | ESA Final Reports on Greenwashing, June 2024 | ESMA36-287652198-2699 and EBA / EIOPA counterparts | Supervisory reports | Soft law | Common supervisory definition of greenwashing |
+
+## Transport, construction, social supply chain
+
+| ID | Act | CELEX | Form | Status on 30 Dec 2026 | Role |
+|---|---|---|---|---|---|
+| count | Regulation (EU) 2026/1030 CountEmissionsEU | 32026R1030 | Regulation | In force 1 Jun 2026; **applies from 2 Dec 2030**, with listed implementing provisions earlier | Until 2 Dec 2030, GHG figures still need a method. From that date the method is mandatory whenever a figure is disclosed |
+| iso14083 | EN ISO 14083:2023 | standard | Voluntary standard, referenced by CountEmissionsEU | Current professional method | Use now as the evidence benchmark for transport GHG claims |
+| epbd | Directive (EU) 2024/1275 Energy Performance of Buildings | 32024L1275 | Directive | In force; national transposition required | Article 11 definition of a zero-emission building |
+| cpr | Regulation (EU) 2024/3110 Construction Products | 32024R3110 | Regulation | In force | Environmental product claims follow declared performance, not a brochure slogan |
+| flr | Regulation (EU) 2024/3015 Forced Labour | 32024R3015 | Regulation | Ban applies from **14 Dec 2027**. Penalty systems due 14 Dec 2026 | “No forced labour” claims need chain evidence before and after the ban date |
+| csddd | Directive (EU) 2024/1760, as amended by (EU) 2026/470 | 32024L1760 | Directive | National measures by 26 Jul 2028; application from **26 Jul 2029**. Article 22 climate-plan duty deleted | Due diligence for very large companies. A marketing claim that the company “is CSDDD compliant” before application is premature |
+| csrd | Directive (EU) 2022/2464, as amended by (EU) 2025/794 and (EU) 2026/470 | 32022L2464 | Directive | Scope narrowed. From financial years starting on or after 1 Jan 2027: more than 1,000 employees and more than EUR 450 million net turnover | Mandatory reports are usually outside UCPD. Reuse in consumer marketing brings UCPD back in |
+| pay | Directive (EU) 2023/970 Pay Transparency | 32023L0970 | Directive | Transposition deadline 7 Jun 2026; transposition incomplete in many Member States | “Equal pay” claims need current national facts |
+| equality | Directives 2000/43/EC, 2000/78/EC, 2004/113/EC, 2006/54/EC and (EU) 2022/2381 | various | Directives | In force | Benchmark for equality and non-discrimination claims |
+| oecd | OECD Guidelines for Multinational Enterprises, 2023 | OECD | Soft law | Current edition | National Contact Point complaints. Low legal severity; high reputational effect |
+
+## Pending, announced withdrawal, and not yet law
+
+| ID | Item | Identifier | Status on 30 Dec 2026 | Audit treatment |
+|---|---|---|---|---|
+| gclaims | Proposal for a Green Claims Directive | COM(2023) 166; procedure 2023/0085(COD) | Never adopted. On 4 Nov 2026 the Commission listed it in the 2027 Work Programme for intended withdrawal within six months. Formal withdrawal not yet completed | Evidence-quality benchmark only. Not a binding duty |
+| sfdr2 | SFDR review | COM(2025) 841; provisional political agreement 19 Nov 2026 | Not yet published in the Official Journal. Application expected about 24 months after entry into force | Do not apply the new categories. Current SFDR and ESMA name guidelines remain the test |
+| dfa | Digital Fairness Act | announced Commission initiative | Proposal stage, if tabled; not adopted | Watch only |
+
+## Non-binding Union guidance used in the audit
+
+| ID | Document | Status |
+|---|---|---|
+| faq_ecgt | Commission services Q&A on Directive (EU) 2024/825, June 2026, updated September 2026 | Not binding. Used because national authorities and the CPC network refer to it |
+| cpc_old | CPC Common Understanding on “old stock” | Soft law. Correct claims; do not destroy stock |
+| ucpd_g | Commission UCPD Guidance 2021/C 526/01, section 4.1.1 | Still the published notice. Recital 42 of EmpCo asked for a later update |
+| ppwr_faq | Commission FAQ on Regulation (EU) 2025/40, second edition August 2026 | Soft law |

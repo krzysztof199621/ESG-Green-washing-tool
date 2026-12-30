@@ -1,0 +1,59 @@
+# Snapshot: transposition of Directive (EU) 2024/825
+
+**Snapshot date used here:** 14 December 2026, from public transposition trackers checked against national publications.  
+**Audit date of this repository:** 30 December 2026.
+
+This table is a working aid. Before an audit is issued, re-check EUR-Lex national transposition measures for Directive (EU) 2024/825 and the national official journal of each targeted Member State. Status can change within weeks.
+
+Union dates:
+
+- Transposition deadline: **27 March 2026**.
+- Application of national measures: **27 September 2026**.
+
+A multi-country audit applies the EmpCo tests as the Union standard in every case. The national column tells the auditor which legal hook and which authority to name, and where a later national date must be disclosed as a residual risk, not as a reason to clear the claim.
+
+## Member States reported as having transposed by 14 December 2026
+
+| Member State | National measure, short | Published | Application note |
+|---|---|---|---|
+| Austria | Amendment of the Unfair Competition Act and consumer-rights acts | 28 July 2026 | From 27 September 2026. Civil enforcement is prominent |
+| Belgium | Act of 22 July 2026 amending the Code of Economic Law | 4 August 2026 | From 27 September 2026. A limited national transitional window for some pre-existing goods was reported |
+| Bulgaria | Amendment of the Consumer Protection Act | 24 September 2026 | Check national application date |
+| Croatia | Amendment of the Consumer Protection Act | 9 June 2026 | Check national application date |
+| Cyprus | Consumer Protection amending law of 2026 | 17 July 2026 | Check national application date |
+| Denmark | Amendment of marketing, consumer-contract and complaint acts | 28 May 2025 | Early transposition |
+| Estonia | Amendment of consumer-protection and related acts | 3 July 2026 | Check national application date |
+| Finland | Amendment of the Consumer Protection Act and related acts | 26 June 2026 | Check national application date |
+| Germany | Third Act amending the UWG and related acts | 19 February 2026 | From 27 September 2026. Competitor litigation under UWG is central |
+| Greece | Law 5317/2026 | 10 July 2026 | Check national application date |
+| Hungary | Act XCIV of 2025 and related consumer acts | 16 December 2025 | Check national application date |
+| Ireland | European Union (Empowering Consumers for the Green Transition) Regulations 2026 | 3 April 2026 | In effect from 27 September 2026 |
+| Italy | Legislative Decree No. 30 of 20 February 2026 amending the Consumer Code | 9 March 2026 | Check national application date |
+| Latvia | Amendments to unfair-practice and related laws | 15 May 2025 | Early transposition |
+| Lithuania | Amendment of the unfair commercial practices law | 1 December 2025 | Early transposition |
+| Luxembourg | Law of 9 June 2026 amending the Consumer Code | 9 June 2026 | Check national application date |
+| Netherlands | Act of 27 May 2026 amending Book 6 of the Civil Code | 24 June 2026 | Check national application date |
+| Poland | Act of 4 September 2026 amending unfair-practice and consumer-rights acts, Dz.U. 2026 poz. 1353 | 19 October 2026 | **National entry into force: 27 September 2027**. Until that date, Polish enforcement of analogous practices continues under existing unfair-practice rules |
+| Romania | Government Emergency Ordinance No. 18/2026 | 26 March 2026 | Check national application date |
+| Slovakia | Act No. 310/2025 | 19 November 2025 | Check national application date |
+| Slovenia | Amendment of the Consumer Protection Act | 29 October 2026 | Application reported from 13 December 2026 |
+
+## Member States reported as outstanding on 14 December 2026
+
+| Member State | Reported status | Audit consequence |
+|---|---|---|
+| Czechia | Legislative process reported as advanced; tracker still listed transposition as incomplete pending publication | Apply Union EmpCo tests. Re-check publication before issuing the report |
+| France | DDADUE bill not adopted by early December 2026. Existing AGEC and Climate and Resilience claim rules already apply | Apply Union EmpCo tests **and** existing French claim rules. DGCCRF is the usual enforcer |
+| Spain | Draft Sustainable Consumption Law had not completed; parliamentary calendar disrupted in autumn 2026 | Apply Union EmpCo tests. Re-check after the new government is formed |
+| Sweden | Draft bill sent to the Council on Legislation on 12 November 2026; proposed application 1 May 2027 | Apply Union EmpCo tests. Disclose the proposed later national date if the campaign is Sweden-only |
+| Malta | No transposing measure identified | Apply Union EmpCo tests and existing consumer law |
+| Portugal | No transposing measure identified | Apply Union EmpCo tests and existing consumer law |
+
+## How the EU audit uses this snapshot
+
+1. Build the Member State list from the client’s actual sales and communication footprint.
+2. Apply Union EmpCo, UCPD, sector regulations and CPC exposure to the whole footprint.
+3. For each Member State, add one line: transposed and applying; transposed with a later national date; not yet transposed; extra national claim law.
+4. Never clear a claim for the whole Union because one Member State has a later national date.
+5. If the campaign also runs in a Member State where EmpCo already applies, the operational verdict follows that exposure.
+6. Record the re-check date on the report cover.

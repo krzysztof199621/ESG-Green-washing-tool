@@ -1,0 +1,123 @@
+# Sector rules that apply across the Union
+
+Status date: **30 December 2026**.  
+Sector law prevails over the UCPD safety net in case of conflict. UCPD still applies to presentation that sector law does not exhaust.
+
+## 1. Food and drink
+
+### Regulation (EU) No 1169/2011, Article 7
+
+Food information, including advertising, must not mislead:
+
+- as to characteristics, composition, origin or method of production;
+- by attributing effects or properties the food does not possess;
+- by suggesting special characteristics when all similar foods possess them;
+- by appearance, packaging or setting that suggests a different food or ingredient.
+
+The operator responsible is the one under whose name the food is marketed.
+
+### Regulation (EU) 2018/848, Article 30
+
+Terms referring to organic production, including the terms in Annex IV and their derivatives and diminutives such as “bio” and “eco”, may be used for in-scope agricultural products only if they comply with the Regulation. The same terms must not be used for in-scope products that do not comply. Trade marks and company names must not mislead consumers into thinking a product is organic.
+
+Processed food may use organic terms in the sales description only if, among other conditions, at least 95% of the agricultural ingredients by weight are organic. Below that threshold, organic terms may appear only in the ingredient list, with the percentage.
+
+The Commission FAQ on EmpCo: “organic” on food is lex specialis. It is not assessed as a generic environmental claim under Annex I point 4a.
+
+Products outside the organic Regulation, such as detergents, are not certified as organic. “Eco” or “bio” on those products is then tested under UCPD and EmpCo.
+
+### Regulation (EC) No 1924/2006
+
+Nutrition and health claims on food follow this Regulation. A health claim must be authorised or otherwise compliant. An environmental claim on a food pack is a separate UCPD and, where relevant, organic-law test.
+
+### EUDR for listed commodities
+
+Regulation (EU) 2023/1115, as amended by Regulation (EU) 2025/2650: main obligations apply from **30 December 2026** for large and medium operators, and from **30 June 2027** for other micro and small operators, with specific timber transition rules. A “deforestation-free” claim on cattle, cocoa, coffee, oil palm, rubber, soya, wood or derived products needs due-diligence evidence. Absence of a due-diligence statement, where required, is both a market-access issue and a misleading-claim issue.
+
+## 2. Packaging — Regulation (EU) 2025/40
+
+General application date: **12 August 2026**. Directive 94/62/EC was largely repealed on that date, with listed residual provisions.
+
+**Article 14.** Environmental claims as defined in Article 2(o) UCPD, concerning packaging properties for which this Regulation sets legal requirements, may be made only if:
+
+- (a) the claims relate only to packaging properties **exceeding** the applicable minimum requirements, in accordance with the criteria, methodologies and calculation rules of the Regulation; and
+- (b) the claims specify whether they relate to the packaging unit, part of the packaging unit, or all packaging placed on the market by the economic operator.
+
+Compliance is demonstrated in the Annex VII technical documentation.
+
+Article 14 does not cover a packaging property for which the Regulation sets no requirement. The Commission FAQ on PPWR gives recycled aluminium content as an example that remains under general claim law.
+
+Later PPWR duties, including principal recyclability grades and minimum recycled content for plastic packaging, apply on later dates, generally linked to 2030 or to delegated acts. Until those minima apply, a “recyclable” or “recycled content” claim is still tested under UCPD and EmpCo, including point 4b if the claim covers the whole pack or the whole product.
+
+## 3. Textiles, fashion and unsold goods
+
+### EmpCo patterns
+
+Fashion greenwashing is usually point 4a or 4b: a collection called sustainable because a small share of fibre is recycled; a self-made “conscious” badge; a carbon-neutral delivery claim based on offsets.
+
+### Regulation (EU) 2024/1781 ESPR
+
+- Article 24: disclosure duties on unsold consumer products, on the timetable in the Regulation.
+- Article 25: from **19 July 2026**, destruction of unsold consumer products listed in Annex VII is prohibited for large companies. Medium-sized companies follow from 19 July 2030. Micro and small companies are outside paragraph 1. Annex VII currently covers apparel, clothing accessories and footwear.
+- Delegated Regulation (EU) 2026/296 sets derogations, including safety, irreparable damage, intellectual-property cases and failed donation, with documentation.
+
+A circularity campaign that says the brand does not destroy unsold clothing must match this practice. Destruction, where it still happens under a derogation, is material information if the campaign implies zero destruction.
+
+Digital product passport duties depend on product-group delegated acts. For textiles, the Commission’s public timeline in 2026 pointed to a delegated act later, with application after a transition. Do not treat a textile DPP as already mandatory unless the applicable delegated act says so. Once a DPP exists, a marketing claim that contradicts passport data is misleading.
+
+## 4. Financial products
+
+### SFDR Regulation (EU) 2019/2088, current law
+
+- Article 8: the product **promotes** environmental or social characteristics.
+- Article 9: the product **has sustainable investment as its objective**.
+- Article 13: marketing communications must not contradict the information disclosed under SFDR.
+
+Selling an Article 8 product as a “sustainable”, “impact” or “net-zero” fund is a classic mismatch. The Commission’s 2023 SFDR Q&A states that marketing must not lead investors to believe that a product pursues sustainable investment when carbon reduction is only a promoted characteristic.
+
+### ESMA fund-name guidelines
+
+Funds using ESG or sustainability-related terms in the name must meet the guidelines’ quantitative threshold, currently **80%**, and the relevant exclusions. The name alone can determine the investor’s decision.
+
+### Taxonomy Regulation (EU) 2020/852
+
+An economic activity is environmentally sustainable only if it substantially contributes to an environmental objective, does no significant harm to the others, complies with minimum safeguards, and meets technical screening criteria. Article 3.
+
+Eligibility is not alignment. A marketing percentage of “Taxonomy-aligned” investments must use the alignment methodology. Recital language of the Regulation itself describes greenwashing as marketing a financial product as environmentally friendly when basic environmental standards have not been met.
+
+### SFDR 2.0
+
+A provisional political agreement was announced on 19 November 2026. Formal adoption and Official Journal publication were still outstanding on 30 December 2026. Until the new regulation applies, the audit uses current SFDR and the ESMA name guidelines. The pending categories “sustainable”, “transition” and “ESG basics” are not yet the legal test.
+
+### ESA greenwashing reports, June 2024
+
+Supervisory definition and examples. Soft law. National competent authorities enforce through SFDR, UCITS, MiFID, IDD and national misleading-information rules.
+
+## 5. Transport, logistics and e-commerce delivery
+
+Regulation (EU) 2026/1030 CountEmissionsEU entered into force on 1 June 2026. Most provisions **apply from 2 December 2030**. The Regulation does not itself require disclosure. When disaggregated GHG information on a transport service starting or ending in the Union is calculated and disclosed, on a contractual or voluntary commercial basis, or because law requires it, the accounting rules will apply.
+
+Until 2 December 2030, a published CO2 figure for a parcel or a journey still needs a stated method, system boundary and data source. EN ISO 14083:2023 is the professional benchmark and the standard CountEmissionsEU will lock in.
+
+Typical findings:
+
+- “Green delivery” when only the last mile is electric: point 4b.
+- “Carbon-neutral parcel” based on offsets: point 4c.
+- A calculator using withdrawn methods or unexplained linear extrapolations: Articles 6 and 7 UCPD.
+- “Environmentally friendly delivery options” at checkout: the option must exist. EmpCo amended the Consumer Rights Directive so that distance-contract information includes such options where available.
+
+Energy-attribute certificates are not the same fact as electricity physically supplied to a vehicle or a site. A “100% renewable energy” claim based only on certificates needs a same-medium explanation if the average consumer would otherwise assume physical supply.
+
+## 6. Construction and real estate
+
+### Directive (EU) 2024/1275, Article 11
+
+A zero-emission building is defined by Union and national thresholds, including no on-site fossil-fuel CO2 emissions from the building’s energy use, and energy-performance limits. An energy-performance certificate class is not a zero-emission certificate. A BREEAM or LEED rating is a voluntary scheme. It does not, by itself, authorise “zero-emission development” or “climate-neutral homes”.
+
+### Regulation (EU) 2024/3110
+
+Construction-product environmental claims must follow declared performance and, where used, an environmental product declaration. A claim that exceeds the modules, scenario or product variant of the EPD is misleading. Marketing must not present a legal construction-product requirement as a distinctive green feature if point 10a applies.
+
+## 7. Energy-related products
+
+Regulation (EU) 2017/1369: the energy label is mandatory for covered products. Top-class performance can support a generic claim such as “energy efficient”, and only for that characteristic. A mandatory label is not a sustainability label under Article 2(q). Presenting the mere existence of a required label as a special green advantage can raise Article 6 and point 10a issues.

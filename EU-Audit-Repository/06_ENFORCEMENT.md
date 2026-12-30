@@ -1,0 +1,58 @@
+# Enforcement across the Union
+
+Status date: **30 December 2026**.
+
+## 1. Who enforces
+
+Consumer-claim rules are enforced by **national competent authorities**, not by a single EU greenwashing agency. Names differ by Member State. Examples: DGCCRF in France, the Verbraucherzentrale / UWG civil route in Austria, ACM in the Netherlands, UOKiK in Poland, AGCM in Italy, the CPC authority in each country.
+
+Financial-product claims are enforced by national financial supervisors, within the ESA framework.
+
+Food organic claims are enforced by national organic control authorities.
+
+EUDR, ESPR and, from 14 December 2027, the Forced Labour Regulation have their own competent authorities.
+
+## 2. CPC Regulation (EU) 2017/2394
+
+A **widespread infringement** includes:
+
+- an infringement harming the collective interests of consumers in at least two Member States other than the Member State of origin, establishment or evidence; or
+- infringements with common features, including the same unlawful practice, committed by the same trader in at least three Member States.
+
+A **widespread infringement with a Union dimension** harms consumers in at least two-thirds of Member States accounting together for at least two-thirds of the Union population.
+
+For a company that runs one English, French or pan-EU campaign, this is the central enforcement risk. The audit therefore records the Member States in which the audited claim is visible.
+
+### Fines for widespread infringements
+
+Directive (EU) 2019/2161 required Member States to set a maximum fine for such infringements of **at least 4% of the trader’s annual turnover** in the Member State or Member States concerned. Where turnover information is not available, the maximum is at least EUR 2 million. Member States may set higher fines, including fines based on worldwide turnover.
+
+National regimes can be stricter. Some Member States use turnover fines that exceed the 4% floor, and some rely more on civil injunctions. The audit states the Union floor and then names the national enforcer. It does not invent a national maximum that has not been checked.
+
+## 3. Representative actions
+
+Directive (EU) 2020/1828 allows qualified entities to bring representative actions for injunctions and redress. Cross-border actions are possible. A pan-EU green or social campaign is a typical target.
+
+## 4. Civil and competitor action
+
+Directive 2006/114/EC requires Member States to provide means for traders and competitors to challenge misleading and unlawful comparative advertising. In several Member States, including Germany and Austria, competitor and association litigation is a primary enforcement path for claim rules.
+
+## 5. Commission infringement proceedings
+
+In May 2026 the Commission opened infringement procedures against Member States that had not fully communicated transposition of Directive (EU) 2024/825. Incomplete national transposition does not make a misleading claim lawful. It changes the national legal hook and the authority’s procedure.
+
+## 6. Old stock
+
+From 27 September 2026, EmpCo applies to existing products. The Commission FAQ and the CPC common understanding point to correction rather than destruction: stickers, point-of-sale information, withdrawal of online claims. Online and advertising claims have no stock grace period. National transitional clauses exist in some transposing laws, for example limited administrative-enforcement windows for goods placed on the market before the application date. Those clauses are national. They do not rewrite the Union standard, and they do not bind other Member States.
+
+## 7. What the audit report must say about enforcement
+
+For a multi-country client, the report lists:
+
+1. Member States where the claim was found.
+2. Whether the claim is visible in three or more Member States, which is the CPC “same trader, same practice” pattern.
+3. The Union legal hook.
+4. The national authority, if identified.
+5. The Union fine floor for a widespread infringement, plus a note that national maxima may be higher.
+6. Civil, competitor and representative-action exposure.
+7. Sector supervisors, if the claim is financial, organic, packaging, construction or deforestation-related.

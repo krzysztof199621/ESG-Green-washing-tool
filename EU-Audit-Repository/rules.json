@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "EU greenwashing and social washing audit rules",
+    "as_of": "2026-12-30",
+    "service": "EU multi-country claim audit",
+    "binding_core": [
+      "UCPD-2005-29",
+      "EmpCo-2024-825",
+      "CRD-2011-83",
+      "MCAD-2006-114",
+      "CPC-2017-2394"
+    ],
+    "empco_national_application_from": "2026-09-27",
+    "green_claims_status": "proposal_withdrawal_announced_2026-11-04_not_law",
+    "sfdr_review_status": "political_agreement_2026-11-19_not_yet_applicable",
+    "countemissions_applies_from": "2030-12-02",
+    "forced_labour_ban_from": "2027-12-14",
+    "eudr_large_medium_from": "2026-12-30",
+    "ppwr_article_14_from": "2026-08-12",
+    "disclaimer": "Analytical tool. Not a legal opinion. Re-check national transposition before issuing a report."
+  },
+  "immediate_reject": [
+    {
+      "code": "2a",
+      "test": "Sustainability label without a certification scheme and without an EU public authority"
+    },
+    {
+      "code": "4a",
+      "test": "Generic environmental claim without recognised excellent environmental performance relevant to the claim, and without same-medium specification"
+    },
+    {
+      "code": "4b",
+      "test": "Environmental claim about the entire product or business when evidence covers only an aspect or a specific activity"
+    },
+    {
+      "code": "4c",
+      "test": "Product GHG neutrality, reduction or positive impact claimed on the basis of offsetting"
+    },
+    {
+      "code": "10a",
+      "test": "Union-wide legal requirement for the product category presented as a distinctive feature"
+    },
+    {
+      "code": "23d-23j",
+      "test": "False or incomplete durability, repair, software-update or consumable information listed in Annex I"
+    }
+  ],
+  "always_on_tests": [
+    "UCPD Article 6 misleading action, including factually correct but deceptive presentation",
+    "UCPD Article 7 misleading omission, including missing scope",
+    "Same-medium specification; QR or website does not cure a generic pack claim",
+    "Implied claims from visuals combined with wording",
+    "Future environmental performance under Article 6(2)(d)",
+    "Irrelevant benefits under Article 6(2)(e)",
+    "Comparison services under Article 7(7)",
+    "Dual quality under Article 6(2)(c) where the same presentation covers different SKUs",
+    "B2B misleading advertising and comparative advertising under Directive 2006/114/EC",
+    "Social characteristics under Article 6(1)(b)",
+    "Reviews and rankings under Directive 2019/2161",
+    "CPC widespread-infringement exposure if the claim is visible in three or more Member States"
+  ],
+  "social_washing": {
+    "blacklist_note": "EmpCo blacklist points are environmental and durability rules. Social claims use UCPD Articles 5 to 7, point 2a for social labels, and sector benchmarks.",
+    "sources": [
+      "UCPD as amended by EmpCo",
+      "Directive 2006/114/EC",
+      "GDPR when people or special-category data appear",
+      "Forced Labour Regulation for chain claims",
+      "Equality directives and Pay Transparency as factual benchmarks",
+      "OECD Guidelines 2023 as low-severity soft law"
+    ]
+  },
+  "sector_rules": {
+    "food": ["Regulation 1169/2011 Article 7", "Regulation 2018/848 Article 30", "Regulation 1924/2006", "EUDR for listed commodities"],
+    "packaging": ["Regulation 2025/40 Article 14", "EmpCo 4a/4b/4c"],
+    "textiles": ["EmpCo 4a/4b", "ESPR unsold-goods destruction ban for large companies from 2026-07-19"],
+    "finance": ["SFDR Articles 8, 9 and 13", "Taxonomy Article 3", "ESMA fund-name guidelines"],
+    "transport": ["UCPD and EmpCo now", "EN ISO 14083 as method benchmark", "CountEmissionsEU from 2030-12-02"],
+    "construction": ["EPBD Article 11", "CPR 2024/3110", "EmpCo 4b/4c"],
+    "energy_products": ["Regulation 2017/1369"]
+  },
+  "verdict": {
+    "red": "Do not publish in the current form. At least one blacklist breach or critical cross-border risk.",
+    "amber": "Conditional publication after correction. No remaining blacklist breach, but medium or high findings remain.",
+    "green": "Cleared for publication, with at most low editorial notes."
+  },
+  "risk_scale": {
+    "critical": "Blacklist breach combined with numerical deception, competitor denigration, or multi-country CPC exposure",
+    "high": "Direct blacklist breach or clear UCPD Article 6 or 7 breach",
+    "medium": "Missing verifiability, asymmetric comparison, attribute transfer, material omission",
+    "low": "Editorial imprecision, soft-law mismatch, minor wording issues"
+  }
+}

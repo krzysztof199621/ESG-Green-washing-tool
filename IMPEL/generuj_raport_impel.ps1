@@ -1,5 +1,5 @@
 ﻿#Requires -Version 5.1
-# Raport audytu witryny https://impel.pl/ zgodnie z INSTRUKCJA_GENEROWANIA_RAPORTOW.md
+# Raport audytu witryny https://impel.pl/ zgodnie z Audyt PL.md
 $ErrorActionPreference = 'Stop'
 $finalPath = Join-Path $PSScriptRoot 'Raport_Audytu_Greenwashingu_Grupa_IMPEL.docx'
 $outPath = Join-Path $env:TEMP 'Raport_Audytu_Greenwashingu_Grupa_IMPEL.docx'

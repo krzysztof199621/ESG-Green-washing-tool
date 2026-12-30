@@ -1,0 +1,34 @@
+# Nota dla zespołu ESG Institute
+
+**Data:** 30 grudnia 2026
+
+Przygotowane zostało repozytorium przepisów unijnych oraz angielska instrukcja audytu dla nowej usługi skierowanej do firm działających w wielu państwach członkowskich UE.
+
+Folder: `EU-Audit-Repository/`
+
+## Co jest w środku
+
+- `README.md` — opis usługi i kolejność czytania.
+- `INDEX.md` — katalog aktów UE, numery CELEX i status na 30 grudnia 2026.
+- `00_HIERARCHY.md`–`08_TRANSPOSITION_SNAPSHOT.md` — przepisy horyzontalne, czarna lista EmpCo, social washing, sektory, raportowanie i łańcuch dostaw, egzekwowanie, soft law, stan transpozycji.
+- `Audyt EU.md` — wiążąca instrukcja przygotowania audytu w języku angielskim.
+- `rules.json` — reguły testów claimów.
+- `NOTA_PL.md` — ta nota.
+
+## Najważniejsze rozstrzygnięcia na 30 grudnia 2026
+
+- Dyrektywa (UE) 2024/825 (EmpCo / ECGT) jest prawem UE. Państwa członkowskie miały stosować przepisy krajowe od 27 września 2026.
+- W usłudze unijnej testy EmpCo są standardem audytu we wszystkich państwach. Późniejsza data krajowa, w tym polskie wejście w życie 27 września 2027, jest odnotowywana jako uwaga krajowa i nie czyści kampanii, która działa także w innych państwach.
+- Projekt Green Claims COM(2023) 166 nigdy nie stał się prawem. 4 listopada 2026 Komisja zapowiedziała wycofanie. Do czasu formalnego wycofania projekt pozostaje tylko wzorcem jakości dowodu.
+- SFDR 2.0 ma porozumienie polityczne z 19 listopada 2026, ale nie jest jeszcze stosowanym prawem. Audyt finansowy zostaje przy obecnym SFDR i wytycznych ESMA.
+- EUDR stosuje się od 30 grudnia 2026 do dużych i średnich operatorów.
+- PPWR art. 14 o oświadczeniach środowiskowych na opakowaniach stosuje się od 12 sierpnia 2026.
+- Zakaz pracy przymusowej z rozporządzenia 2024/3015 stosuje się od 14 grudnia 2027; claim „bez pracy przymusowej” jest już dziś faktem ocenianym przez UCPD.
+- CountEmissionsEU stosuje metodykę od 2 grudnia 2030; liczba CO2 publikowana wcześniej i tak wymaga metody, obecnie najlepiej EN ISO 14083.
+
+## Jak używać
+
+Audyt wyłącznie polski zostaje przy dotychczasowej bazie i instrukcji `Audyt PL.md`.  
+Audyt firmy sprzedającej w więcej niż jednym państwie UE idzie przez to repozytorium i `Audyt EU.md`. Raport dla klienta tej usługi pisze się po angielsku.
+
+To narzędzie analityczne. Nie zastępuje opinii prawnej w poszczególnych państwach członkowskich.

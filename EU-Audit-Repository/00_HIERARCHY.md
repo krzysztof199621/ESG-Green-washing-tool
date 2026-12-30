@@ -1,0 +1,83 @@
+# Hierarchy of Union rules for an EU claim audit
+
+Status date: **30 December 2026**.
+
+## Working definitions
+
+**Greenwashing**, in the sense used by the European Supervisory Authorities in 2024, is a practice in which sustainability-related statements, declarations, actions or communications do not clearly and fairly reflect the underlying sustainability profile of an entity, a financial product or a financial service, and may mislead consumers, investors or other market participants. Intention is not required.
+
+**Environmental claim**, Article 2(o) of Directive 2005/29/EC as inserted by Directive (EU) 2024/825: any message or representation that is not mandatory under Union or national law, in any form, including text, pictorial, graphic or symbolic representation, such as labels, brand names, company names or product names, in a commercial communication, which states or implies that a product, product category, brand or trader has a positive or zero impact on the environment, is less damaging than others, or has improved its impact over time.
+
+**Social washing**, for this repository: a voluntary statement about people, work, equality, human rights, ethics, animal welfare or social impact that the average consumer can read as a broader, firmer or better-verified fact than the trader can show. Directive (EU) 2024/825 added **social characteristics** and **circularity aspects** to the main characteristics of a product in Article 6(1)(b) UCPD. Recital 3 lists working conditions, wages, social protection, safety, social dialogue, human rights, equal treatment, gender equality, inclusion, diversity, social initiatives and animal welfare.
+
+The EmpCo blacklist is a list of **environmental** and durability practices. Social claims are tested mainly under Articles 5, 6 and 7 UCPD, including the new social-characteristics wording.
+
+## Which instrument applies
+
+```
+1. Is the statement required by Union or national law?
+   YES → it is not a voluntary environmental claim.
+         Presenting a Union-wide legal requirement as a distinctive
+         feature is still prohibited: Annex I point 10a UCPD.
+   NO  → continue.
+
+2. Is a reserved sector term used?
+   Food “organic / bio / eco”     → Regulation (EU) 2018/848, Article 30.
+   Fund name with ESG terms      → SFDR plus ESMA fund-name guidelines.
+   Building “zero-emission”      → Directive (EU) 2024/1275, Article 11.
+   Packaging recyclability claim → Regulation (EU) 2025/40, Article 14,
+                                   plus UCPD.
+   Transport GHG figure          → method now; CountEmissionsEU from
+                                   2 December 2030 when a figure is disclosed.
+
+3. Who is the audience?
+   Consumer (B2C)   → UCPD as amended by EmpCo, from 27 September 2026
+                      as the Union application date.
+   Trader (B2B)     → Directive 2006/114/EC.
+   Investor         → SFDR, Taxonomy, “fair, clear and not misleading”.
+
+4. Always-on test
+   Truth + full scope + materiality + evidence in the same medium
+   + no offset-based product carbon-neutrality claim
+   + sustainability label only from a certification scheme or an EU public authority.
+```
+
+## Lex specialis before the safety net
+
+Recital 39 of Directive (EU) 2024/825: UCPD and the Consumer Rights Directive remain the safety net. Sector law prevails in case of conflict.
+
+Examples:
+
+- A food product labelled “organic” is tested under Regulation (EU) 2018/848. The Commission FAQ of 2026 states that “organic” on food is not the generic-claim test in Annex I point 4a.
+- A packaging claim about a property regulated by the PPWR must also meet Article 14 of Regulation (EU) 2025/40, which has applied since 12 August 2026.
+- A financial-product name is tested under SFDR and ESMA guidelines. Consumer law still applies to retail marketing that consumers see.
+
+## Directive versus regulation in a multi-country audit
+
+| Form | What the auditor does |
+|---|---|
+| Regulation | Apply the text directly in every Member State. National authorities enforce it. |
+| Directive, fully harmonised consumer rule | Use the directive text as the Union audit standard. Then record whether each targeted Member State has transposed, and whether the national application date has started. |
+| Directive, minimum harmonisation | Apply the Union minimum, then check gold-plating in each Member State. Pay Transparency is an example: Member States may go further. |
+| Soft law | Use as interpretation and enforcement practice. Do not cite as a statute. |
+
+## Union application date versus national calendar
+
+Article 4 of Directive (EU) 2024/825 required Member States to apply transposing measures from **27 September 2026**. That date has passed.
+
+Where a Member State has not transposed, or has set a later national date, the company still faces three Union-level risks:
+
+1. Existing national rules on misleading practices are interpreted in line with the directive.
+2. A campaign running in a Member State that has already applied EmpCo is immediately exposed there.
+3. Cross-border dissemination can trigger CPC cooperation even if one Member State is late.
+
+The audit therefore **always** applies the EmpCo tests as the Union standard for a multi-country EU service. It then adds a national note where a Member State has delayed application. The Poland-only tool may use a different domestic verdict until 27 September 2027. The EU service does not copy that domestic delay onto a campaign that also runs in Germany, France, Italy or another Member State.
+
+## What this repository does not treat as a marketing prohibition
+
+CSRD, the Taxonomy Article 8 KPIs, CSDDD and EUDR are primarily reporting or due-diligence duties. They enter the claim audit when:
+
+- the company repeats a reporting figure in advertising;
+- the advertising contradicts the report;
+- the company claims legal compliance that it does not have;
+- a sector rule, such as EUDR, makes a product claim depend on due diligence.

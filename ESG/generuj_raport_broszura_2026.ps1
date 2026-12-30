@@ -1,5 +1,5 @@
 ﻿#Requires -Version 5.1
-# Audyt broszury handlowej ESG Institute 2026 zgodnie z INSTRUKCJA_GENEROWANIA_RAPORTOW.md
+# Audyt broszury handlowej ESG Institute 2026 zgodnie z Audyt PL.md
 $ErrorActionPreference = 'Stop'
 $finalPath = Join-Path $PSScriptRoot 'Raport_Audytu_Greenwashingu_ESG_Institute_Broszura_2026.docx'
 $outPath = Join-Path $env:TEMP 'Raport_Audytu_Greenwashingu_ESG_Institute_Broszura_2026.docx'

@@ -1,0 +1,76 @@
+# EmpCo blacklist and related prohibitions
+
+Status date: **30 December 2026**.  
+Source: Annex to Directive (EU) 2024/825, inserting points into Annex I of Directive 2005/29/EC.  
+These practices are unfair **in all circumstances**. The transactional-decision test is not required.
+
+Union application date of national measures: **27 September 2026**.
+
+## Blacklist used in this audit
+
+| Point | Prohibited practice | Typical failing example | What can still be said |
+|---|---|---|---|
+| **2a** | Displaying a sustainability label that is not based on a certification scheme or not established by public authorities | Brand-owned “Eco Certified” leaf with no independent scheme | A label from an EmpCo certification scheme, or from an EU public authority such as the EU Ecolabel or EMAS |
+| **4a** | Making a generic environmental claim for which the trader cannot demonstrate recognised excellent environmental performance relevant to the claim | “Eco-friendly”, “green”, “climate friendly”, “biodegradable”, “energy efficient” with no specification on the same medium and no relevant Ecolabel, type I scheme, or top Union class | A specified claim on the same medium, for example “this bottle is made from 100% recycled PET” |
+| **4b** | Making an environmental claim about the entire product or the trader’s entire business when it concerns only a certain aspect of the product or a specific activity | “Made with recycled material” when only the packaging is recycled; “we use only renewable energy” when several sites still use fossil fuels | A claim limited to the aspect that is true, with the limit visible on the same medium |
+| **4c** | Claiming, based on offsetting of greenhouse gas emissions, that a product has a neutral, reduced or positive impact on the environment in terms of greenhouse gas emissions | “Climate neutral delivery thanks to offsets”; “CO2 neutral certified” product | Information about investment in climate projects, if it is not misleading and is not presented as the product’s own GHG performance. A product claim based on actual lifecycle impact inside the product value chain is a different case and still needs evidence |
+| **10a** | Presenting requirements imposed by law on all products within the relevant product category on the Union market as a distinctive feature of the trader’s offer | “Free from substances already banned in the EU for this category” | Promotion of compliance that applies only to some products in the category, for example certain Union sustainability rules that imported competing products need not meet |
+| **23d** | Withholding information that a software update will negatively affect functioning | Inviting an operating-system update without saying it will slow the device or reduce battery life | Full information on the negative effect |
+| **23e** | Presenting a software update as necessary when it only enhances functionality | Calling a feature update a mandatory security update | A clear statement that the update adds features |
+| **23f** | Commercial communication for a good containing a feature introduced to limit durability, where information on the feature and its effects is available to the trader | Advertising a product designed to fail after a set period | No such communication once the information is available |
+| **23g** | Falsely claiming a certain durability in usage time or intensity under normal conditions | “Lasts 5,000 cycles” when normal prescribed use does not achieve that | A durability figure supported by normal-use evidence |
+| **23h** | Presenting a good as allowing repair when it does not | “Fully repairable” for a sealed, non-repairable good | Repair information that matches the actual repair path |
+| **23i** | Inducing the consumer to replace or replenish consumables earlier than technically necessary | Printer settings that demand cartridge replacement before the cartridge is empty | Replacement prompts based on actual remaining life |
+| **23j** | Withholding information that non-original consumables, spare parts or accessories impair functionality, or falsely claiming that such impairment will happen | Hidden lock-out of third-party cartridges; or a false warning that third-party parts will damage the good | Accurate information on real compatibility limits |
+
+## Decision tree for copy, pack and advertisement
+
+```
+GENERIC WORDING (eco, green, sustainable, climate friendly, biodegradable)
+  ├─ specification in clear and prominent terms on the SAME medium?
+  │    YES → no longer generic; still apply Articles 6 and 7 and sector law
+  │    NO  → is recognised excellent environmental performance relevant
+  │          to THIS claim demonstrated?
+  │            YES → 4a not triggered; check other rules
+  │            NO  → REJECT under 4a
+  │
+WHOLE-PRODUCT OR WHOLE-COMPANY CLAIM
+  └─ evidence covers only a part or one activity? → REJECT under 4b
+     Narrow the words to the proven aspect.
+
+CARBON / CLIMATE NEUTRALITY OF A PRODUCT
+  ├─ based on offsets? → REJECT under 4c
+  └─ based on the product’s own lifecycle inside its value chain?
+       still needs evidence; do not call it neutral if residual emissions remain
+
+SELF-MADE “ECO” LOGO
+  └─ no certification scheme and no EU public authority? → REJECT under 2a
+
+LEGAL MINIMUM SOLD AS A VIRTUE
+  └─ requirement applies to all products of that category on the Union market?
+       YES → REJECT under 10a
+```
+
+## Recognised excellent environmental performance
+
+Article 2(s) allows three routes:
+
+1. EU Ecolabel under Regulation (EC) No 66/2010, for the product group and the characteristic relevant to the claim.
+2. A national or regional EN ISO 14024 type I ecolabelling scheme officially recognised in the Member States.
+3. Top environmental performance under other Union law, for example the top energy class under Regulation (EU) 2017/1369, and only for a claim that matches that characteristic.
+
+The performance must be **relevant to the entire claim**. Recital 10: EU Ecolabel does not justify “biodegradable” if the product-group criteria contain no biodegradability requirement. Recital 10 also blocks “sustainable”, “conscious” or “responsible” based only on environmental excellence.
+
+## Sustainability labels and third-country schemes
+
+A sustainability label needs a certification scheme meeting Article 2(r), or establishment by a public authority. The Commission FAQ of 2026 states that the legislative context points to EU public authorities. A label established only by a third-country public authority is treated as prohibited under point 2a unless it is based on a certification scheme.
+
+Voluntary green-bond standards aimed at professional investors are not sustainability labels under recital 7. Consumer marketing of those products still has to be fair, clear and not misleading.
+
+## Future performance is not on the blacklist
+
+“We will be climate neutral by 2040” is tested under Article 6(2)(d), case by case. It needs a public, verifiable plan, measurable targets, allocated resources, and regular independent verification whose findings consumers can see. A future company target does not authorise a present product claim of carbon neutrality.
+
+## Durability and repair sit next to the Right to Repair Directive
+
+From 31 July 2026, Directive (EU) 2024/1799 requires manufacturers of goods covered by Union reparability requirements listed in its Annex II to repair those goods under stated conditions. A “repairable” claim for such a good must match that duty and the pre-contract information required by the Consumer Rights Directive.

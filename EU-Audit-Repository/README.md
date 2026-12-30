@@ -1,0 +1,40 @@
+# EU Greenwashing and Social Washing Audit Repository
+
+**ESG Institute**  
+**Status date:** 30 December 2026  
+**Language of the service pack:** English  
+**Audience:** companies that place products or services on the market in more than one EU Member State, and auditors preparing an EU-wide claim audit.
+
+This folder is the EU-universal counterpart of the Polish knowledge base used for domestic audits. It holds Union law that applies, or will apply, in every Member State, plus the operating instruction for an EU multi-country greenwashing and social washing audit.
+
+This repository is an analytical compliance tool. It is not a legal opinion and it does not replace advice from counsel qualified in each Member State where the company communicates.
+
+## What to read first
+
+1. [`00_HIERARCHY.md`](00_HIERARCHY.md) — which act is binding, which is sector-specific, and which is only guidance.
+2. [`01_HORIZONTAL_CLAIMS_LAW.md`](01_HORIZONTAL_CLAIMS_LAW.md) — UCPD as amended by Directive (EU) 2024/825, Consumer Rights Directive, B2B advertising.
+3. [`02_ECGT_BLACKLIST.md`](02_ECGT_BLACKLIST.md) — practices prohibited in all circumstances.
+4. [`03_SOCIAL_WASHING.md`](03_SOCIAL_WASHING.md) — social and ethical claims.
+5. [`04_SECTOR_RULES.md`](04_SECTOR_RULES.md) — food, packaging, textiles, finance, transport, construction, energy labelling.
+6. [`05_REPORTING_AND_SUPPLY_CHAIN.md`](05_REPORTING_AND_SUPPLY_CHAIN.md) — CSRD, Taxonomy, CSDDD, Forced Labour Regulation, EUDR. These are substantiation and consistency sources. They become marketing-law issues when the company reuses the information in consumer communication.
+7. [`06_ENFORCEMENT.md`](06_ENFORCEMENT.md) — Member State authorities, CPC coordinated actions, fines.
+8. [`07_SOFT_LAW_AND_PENDING.md`](07_SOFT_LAW_AND_PENDING.md) — Commission FAQ, CPC old-stock understanding, Green Claims proposal, SFDR 2.0.
+9. [`08_TRANSPOSITION_SNAPSHOT.md`](08_TRANSPOSITION_SNAPSHOT.md) — how national transposition of Directive (EU) 2024/825 stood in December 2026.
+10. [`Audyt EU.md`](Audyt%20EU.md) — binding method for preparing and writing the EU audit.
+11. [`INDEX.md`](INDEX.md) — catalogue of acts, CELEX numbers and status.
+12. [`rules.json`](rules.json) — machine-readable tests used by the audit method.
+
+## Design of the new service
+
+A company operating in several Member States needs one Union baseline. Directives still have to be transposed, so the audit then maps national deviations. Regulations bind directly.
+
+The audit therefore has two layers:
+
+- **Union layer:** tests that are the same in every Member State because they come from a regulation, or from a fully harmonised directive whose content is the audit standard.
+- **National layer:** residual checks for language of consumer information, later application dates, gold-plating, extra claim laws, and the competent enforcer.
+
+One commercial communication visible in three or more Member States can be treated as a widespread infringement under Regulation (EU) 2017/2394. The audit therefore scores cross-border exposure separately from a single-country finding.
+
+## Relationship to the Polish tool
+
+The Polish knowledge base in `knowledge-base/` remains the source for a Poland-only audit. This EU repository does not replace Polish acts. Where a client sells only in Poland, use `../Audyt PL.md`. Where a client sells in more than one Member State, use this repository and `Audyt EU.md`.

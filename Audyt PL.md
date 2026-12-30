@@ -1,4 +1,6 @@
-# Instrukcja generowania raportów audytu greenwashingu
+# Audyt PL
+
+Instrukcja generowania raportów audytu greenwashingu dla firm działających w Polsce.
 
 Ten plik jest wiążącą specyfikacją każdego raportu audytu w Green Washing Tool. Przed napisaniem raportu odczytaj go i stosuj bez odstępstw. W razie sprzeczności z kalendarzem lub skrótowymi testami w `knowledge-base/` (stan bazy: 15 września 2026 r., wtedy jeszcze bez ogłoszonej ustawy) stosuje się tę instrukcję.
 

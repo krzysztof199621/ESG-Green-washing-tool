@@ -1,0 +1,69 @@
+# Soft law, guidance and instruments that are not yet binding
+
+Status date: **30 December 2026**.
+
+These texts help interpretation. They are not statutes. The audit cites them as guidance or as pending process.
+
+## 1. Commission services Q&A on Directive (EU) 2024/825
+
+June 2026, with a September 2026 update that includes the CPC common understanding on old stock.
+
+The document states that it is not a formal Commission position and not a binding interpretation. Only the Court of Justice can interpret Union law authoritatively. National authorities enforce.
+
+Use the Q&A for:
+
+- implied claims and visuals;
+- brand and product names;
+- generic versus specified claims;
+- same-medium specification;
+- carbon-neutrality claims;
+- recognised excellent environmental performance;
+- certification schemes;
+- social characteristics;
+- offsets and point 4c;
+- future-performance plans;
+- comparison services;
+- “organic” on food;
+- vegan and vegetarian labels;
+- legal requirements that do not cover every product in the category;
+- third-country public labels;
+- old stock;
+- scope of corporate reporting versus consumer marketing.
+
+The 2021 UCPD Guidance Notice, 2021/C 526/01, remains the published notice. Recital 42 of EmpCo asked the Commission to update it. The Q&A says the update will follow after a period of application.
+
+## 2. CPC common understanding on old stock
+
+Practical enforcement understanding: correct non-compliant claims on products already in the chain; do not require destruction of stock as the first remedy; online claims are corrected immediately. National authorities retain discretion.
+
+## 3. Green Claims proposal COM(2023) 166
+
+The proposal would have required substantiation, communication rules and, in many cases, ex-ante verification of explicit environmental claims.
+
+It **never became law**. Negotiations stalled in 2025. On **4 November 2026** the Commission listed the proposal in Annex III of the 2027 Work Programme among proposals it intends to withdraw within six months. On 30 December 2026 the formal withdrawal had not yet been completed. Procedure 2023/0085(COD) remained the legislative reference.
+
+**Audit rule:** do not cite Green Claims as a legal duty. Article 3 of the proposal may be used as a quality benchmark for evidence: scope, scientific basis, lifecycle significance, trade-offs, primary data, and separate presentation of offsets. The binding tests remain UCPD, EmpCo and sector regulations.
+
+## 4. SFDR review
+
+Commission proposal COM(2025) 841 of 20 November 2025. Provisional political agreement between Parliament and Council on 19 November 2026. Coreper endorsement of a compromise text was reported in December 2026. Formal adoption and Official Journal publication were still outstanding on 30 December 2026. Application is expected about 24 months after entry into force.
+
+Until application, current SFDR Articles 8 and 9 and the ESMA fund-name guidelines remain the audit test. Do not recategorise a fund as “sustainable”, “transition” or “ESG basics” under the pending text.
+
+## 5. Digital Fairness Act
+
+A possible future consumer-law reform has been discussed. It is not adopted law. EmpCo and UCPD remain the consumer-claim framework.
+
+## 6. Voluntary standards
+
+ISO 14021, ISO 14024, ISO 14040, ISO 14044, ISO 14067, EN ISO 14083, EN 15804, BREEAM, LEED, GRI and similar standards are evidence tools or voluntary schemes. They become legally relevant when:
+
+- Union law refers to them, as EmpCo refers to EN ISO 14024 type I schemes;
+- the company claims to follow them;
+- a sustainability label is presented as a certification.
+
+A voluntary building certificate does not equal a zero-emission building under Directive (EU) 2024/1275. An ISO 14001 certificate does not equal recognised excellent environmental performance for a product claim.
+
+## 7. OECD Guidelines 2023
+
+Soft law with a National Contact Point procedure in each adhering country. See the social-washing file. Severity in the marketing audit: low, with a reputational note.

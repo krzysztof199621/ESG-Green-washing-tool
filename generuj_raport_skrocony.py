@@ -5,7 +5,7 @@ Wzór formy: wzory/WZOR_raport_skrocony.docx
 Raport: LIBRA/Raport_Skrocony_Audytu_Greenwashingu_Libra_Partners.docx
 
 Trzy ustalenia rozstrzygające werdykt. Dwa ustalenia o ryzyku średnim zostają
-w raporcie pełnym. Kalendarz i podstawy: INSTRUKCJA_GENEROWANIA_RAPORTOW.md.
+w raporcie pełnym. Kalendarz i podstawy: Audyt PL.md.
 Identyfikacja: pas #08181F, błękit #3A61B3, akcent #2F8DBC, pole #E8F0FA.
 """
 

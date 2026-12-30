@@ -1,5 +1,5 @@
 ﻿#Requires -Version 5.1
-# Audyt sekcji http://localhost:8085/#uslugi zgodnie z INSTRUKCJA_GENEROWANIA_RAPORTOW.md
+# Audyt sekcji http://localhost:8085/#uslugi zgodnie z Audyt PL.md
 $ErrorActionPreference = 'Stop'
 $finalPath = Join-Path $PSScriptRoot 'Raport_Audytu_Greenwashingu_ESG_Institute_Uslugi.docx'
 $outPath = Join-Path $env:TEMP 'Raport_Audytu_Greenwashingu_ESG_Institute_Uslugi.docx'

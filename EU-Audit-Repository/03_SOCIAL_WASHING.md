@@ -1,0 +1,90 @@
+# Social washing under Union law
+
+Status date: **30 December 2026**.
+
+Social washing in this service is a voluntary commercial statement about people, labour, equality, human rights, ethics, inclusion, charity or animal welfare that the average consumer can take as a wider or better-verified fact than the company can show.
+
+Directive (EU) 2024/825 did **not** add social-claim points to the UCPD blacklist. It did add social characteristics to Article 6(1)(b) and to the comparison rule in Article 7(7). Sustainability labels that promote social characteristics fall under Annex I point 2a.
+
+## 1. What counts as a social characteristic
+
+Recital 3 of Directive (EU) 2024/825, restated in the Commission FAQ:
+
+- quality and fairness of working conditions across the value chain, including adequate wages, social protection, workplace safety and social dialogue;
+- respect for human rights;
+- equal treatment and equal opportunities, including gender equality, inclusion and diversity;
+- contributions to social initiatives;
+- ethical commitments, such as animal welfare.
+
+A vegan or vegetarian label is not automatically a sustainability label. If the trader implies an environmental or social benefit, for example “vegan = better for the planet”, the FAQ treats that implication as an environmental or social claim.
+
+## 2. Union tests that apply in every Member State
+
+### UCPD Articles 5, 6 and 7
+
+- A false statement about working conditions, charity, diversity or human-rights due diligence is a misleading action.
+- A true statement presented so that the average consumer overreads its scope is also misleading. “Ethical brand” or “decent work in our supply chain” without a same-medium limit is the usual case.
+- Omitting the site, supplier, country, period or share of products covered is a misleading omission when that information would change the transactional decision.
+- After EmpCo, social characteristics are expressly a main characteristic of the product.
+
+### Sustainability labels — Annex I point 2a
+
+A private “Fair Employer”, “Diversity Certified” or “Human Rights Approved” mark needs a certification scheme or an EU public authority. A self-awarded social badge fails point 2a.
+
+### Comparative advertising — Directive 2006/114/EC Article 4
+
+“More ethical than competitor X” or “the only inclusive brand in the category” must compare a material, verifiable and representative feature, by a common method, without denigration.
+
+### Reviews and rankings — Directive (EU) 2019/2161
+
+Claims that reviews come from real users require reasonable and proportionate checks. Fake reviews, including fake reviews praising ethics or sustainability, are prohibited.
+
+### Children
+
+Annex I point 28 UCPD: a direct exhortation to children to buy, or to persuade parents or other adults to buy, is prohibited in all circumstances. Audiovisual commercial communications must also respect Directive 2010/13/EU, including rules protecting minors.
+
+### Personal data and imagery — Regulation (EU) 2016/679
+
+A diversity or “our people” campaign that shows an identifiable person processes personal data. Article 5 and Article 6 require a lawful basis, fairness and transparency. Article 9 restricts processing of special-category data, including racial or ethnic origin, health, sex life or sexual orientation. A campaign built on those data needs an Article 9 condition. Consent of a child for an information-society service offered directly to a child follows Article 8: 16 years, unless the Member State has lowered the age, not below 13.
+
+### Equality directives as the factual benchmark
+
+When a company claims equal pay, no discrimination, or an inclusive workplace, the factual benchmark is Union equality law as transposed nationally:
+
+- Directive 2006/54/EC, equal treatment in employment;
+- Directive 2000/43/EC, race and ethnic origin;
+- Directive 2000/78/EC, employment equality framework;
+- Directive 2004/113/EC, goods and services;
+- Directive (EU) 2023/970, pay transparency.
+
+Pay Transparency had a transposition deadline of 7 June 2026. On that date only a minority of Member States had fully transposed. An “equal pay certified across the EU” claim is therefore tested against the facts in each country of operation, not against a uniform national statute.
+
+## 3. Supply-chain social claims
+
+| Claim | Union source to check | Audit point |
+|---|---|---|
+| “No forced labour” | Regulation (EU) 2024/3015 applies the market ban from **14 December 2027**. ILO definition is the reference | The claim is a present fact. It needs chain evidence now. From 14 December 2027 the product ban is also a market-access rule |
+| “We comply with CSDDD” | Directive (EU) 2024/1760 as amended by (EU) 2026/470. Company duties apply from **26 July 2029** | A present-tense compliance claim before application is premature. Describe actual due diligence instead |
+| “Living wage suppliers” / “audited factories” | UCPD Articles 6 and 7; Forced Labour Regulation evidence | Name the share of spend or sites covered, the audit type and the year |
+| “Deforestation-free and fair” | EUDR for listed commodities; UCPD for the fairness half | Split the claim. EUDR evidence does not prove labour conditions |
+
+## 4. OECD Guidelines
+
+The OECD Guidelines for Multinational Enterprises on Responsible Business Conduct, 2023 edition, are recommendations. Each adhering country has a National Contact Point. A complaint can lead to a published statement. That process is not a court judgment.
+
+In this audit, a mismatch with the Guidelines is recorded as **low** legal severity, with a reputational note. If the same sentence is a misleading commercial practice, the UCPD finding keeps its own severity. The OECD note does not replace the UCPD finding.
+
+Phrases that commonly trigger a National Contact Point filing: “we implement the OECD Guidelines”, “full stakeholder dialogue”, “Paris-aligned transition”, “responsible supply chain”, without a description that matches what the company actually does.
+
+## 5. Reporting reuse
+
+A CSRD sustainability statement is typically outside UCPD when it is the mandatory investor report. The Commission FAQ states that reuse of that information in voluntary consumer advertising brings the advertisement inside UCPD. A careers page, a product page or a campaign that quotes “zero pay gap” or “100% audited suppliers” from an ESG report is a social claim and is audited as such.
+
+## 6. Six questions before a social claim is cleared
+
+1. Does the claim identify who, which site or supplier, and which period?
+2. Is a social badge backed by a certification scheme or an EU public authority?
+3. Do reviews and “best employer” rankings show their source on the same medium?
+4. Does a comparison with a competitor meet Article 4 of Directive 2006/114/EC?
+5. If people appear in the campaign, is there a GDPR basis, and Article 9 if special-category data are involved?
+6. Can the company show the labour, pay, safety or human-rights fact in each Member State where the claim is used?

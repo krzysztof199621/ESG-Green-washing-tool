@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generator raportu audytu greenwashingu dla ESG INSTITUTE.
 
-Zgodny ze specyfikacją INSTRUKCJA_GENEROWANIA_RAPORTOW.md oraz wzorcem
+Zgodny ze specyfikacją Audyt PL.md oraz wzorcem
 Skład kolejnych raportów: sklad_raportu.py i wzory/WZOR_raport.docx.
 Ten generator zachowuje dotychczasowy skład do czasu przebudowy.
 """

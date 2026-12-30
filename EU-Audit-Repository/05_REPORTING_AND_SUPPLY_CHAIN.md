@@ -1,0 +1,83 @@
+# Reporting, taxonomy disclosure and supply-chain duties
+
+Status date: **30 December 2026**.
+
+These acts are not, by themselves, the consumer-advertising blacklist. They matter in an EU claim audit because marketing often repeats, simplifies or contradicts them.
+
+## 1. CSRD after Omnibus I
+
+Directive (EU) 2022/2464, as amended by Directive (EU) 2025/794 and Directive (EU) 2026/470.
+
+Directive (EU) 2026/470 was published in the Official Journal on 26 February 2026 and entered into force on 18 March 2026. Member States transpose the CSRD-related amendments within the period set by that Directive.
+
+From financial years starting on or after **1 January 2027**, the sustainability-reporting scope is undertakings or groups that exceed **both** EUR 450 million net turnover and an average of **1,000 employees**. Listed SMEs were removed from scope. For financial years 2024 to 2026, the first-wave rules for large public-interest entities with more than 500 employees continued, subject to a Member State option to exempt undertakings below the new thresholds for years starting between 1 January 2025 and 31 December 2026.
+
+**Audit use**
+
+- Check whether the company is in CSRD scope for the year of the communication.
+- A mandatory sustainability statement is typically outside UCPD.
+- A consumer advertisement, product page or social post that repeats ESRS figures is inside UCPD.
+- “We report under CSRD / ESRS” is a factual claim. It is misleading if the company is out of scope or the report does not exist.
+- Selective quotation of a favourable ESRS datapoint, while omitting a material adverse datapoint that changes the meaning, is a misleading omission once the figure is used in marketing.
+
+## 2. Taxonomy Article 8 disclosures
+
+Undertakings that must publish a sustainability statement disclose how and to what extent their activities are associated with environmentally sustainable economic activities. Non-financial undertakings disclose turnover, CapEx and OpEx KPIs.
+
+**Audit use**
+
+- “Taxonomy-aligned” in marketing must mean alignment under Article 3, not eligibility.
+- A KPI taken from the report and reused in advertising must keep the same scope, year and denominator.
+- Minimum safeguards in Article 18 connect environmental alignment with social and human-rights conditions. A “Taxonomy green” consumer claim that hides a known safeguard failure is misleading.
+
+## 3. CSDDD after Omnibus I
+
+Directive (EU) 2024/1760, as amended by Directive (EU) 2026/470.
+
+- EU companies: at least 5,000 employees **and** more than EUR 1.5 billion net worldwide turnover.
+- Non-EU companies: more than EUR 1.5 billion net turnover in the Union.
+- Member States transpose by **26 July 2028**.
+- Company duties apply from **26 July 2029**.
+- Article 16 reporting applies for financial years starting on or after 1 January 2030.
+- Article 22, the climate transition plan duty, was deleted by Directive (EU) 2026/470 with effect from 18 March 2026.
+
+CSDDD still requires in-scope companies to conduct human-rights and environmental due diligence in their own operations, subsidiaries and chains of activities, on a risk-based approach.
+
+**Audit use**
+
+- Do not treat CSDDD as a current marketing licence or as a current company duty before 26 July 2029.
+- “CSDDD compliant”, “EU due diligence certified” or “we meet the EU supply-chain directive” is misleading if used as a present compliance claim before application, or if used by a company outside scope.
+- Describe actual due diligence: scope, method, year, coverage.
+- Deletion of Article 22 does not delete CSRD transition-plan disclosures for companies still in CSRD scope, and does not authorise an unsupported “Paris-aligned” marketing claim. Future environmental performance still needs Article 6(2)(d) UCPD.
+
+## 4. Forced Labour Regulation (EU) 2024/3015
+
+- In force from 13 December 2024.
+- Market ban applies from **14 December 2027**.
+- Member States had to designate competent authorities by 14 December 2025 and establish penalty systems by 14 December 2026.
+- The ban covers placing or making available on the Union market, and export from the Union market, of products made with forced labour, including distance sales targeting Union end users.
+- The Regulation does not itself add a new audit or reporting duty beyond existing Union or national law. Economic operators remain responsible for not placing such products on the market once the ban applies.
+
+**Audit use**
+
+- “No forced labour” is a present factual claim under UCPD, including before December 2027.
+- From 14 December 2027 a false claim also sits next to a product-ban investigation risk.
+- A social label implying a forced-labour-free chain needs a certification scheme or an EU public authority if it is a sustainability label.
+
+## 5. EUDR Regulation (EU) 2023/1115
+
+See the sector file. For a multi-country company, EUDR is a Union regulation: the same due-diligence logic applies in every Member State. A claim of legal compliance is false if the operator has not submitted the required due-diligence statement for in-scope products after the applicable date.
+
+## 6. How reporting and marketing must line up
+
+For each marketing figure that also appears in a sustainability report, the auditor records:
+
+| Field | Check |
+|---|---|
+| Same year | Marketing year equals report year, or the difference is stated |
+| Same boundary | Group, site, product or value chain |
+| Same metric | Location-based versus market-based energy; gross versus net GHG; eligibility versus alignment |
+| Same assurance | If marketing says “audited” or “assured”, the assurance opinion covers that figure |
+| No omitted qualifier | Targets, restatements and limitations travel with the figure |
+
+A mismatch is a UCPD finding when the marketing reaches consumers. It is an SFDR Article 13 finding when the marketing is a financial-product communication. It is a Directive 2006/114/EC finding when the marketing is B2B advertising.
